@@ -1,0 +1,56 @@
+# Reproducing and interpreting the checks
+
+[English overview](README.md) · [中文说明](README.zh-CN.md)
+
+## Inputs and fixed-point contract
+
+[src/stim.txt.gz](src/stim.txt.gz) contains 12,288 synthetic slots. Each line holds a signed sample, gap bit and clip bit. The 12 windows are independent steady-state segments of a simulated 64 kS/s front end with a 1 kHz cosine reference. Valid 12-bit ADC codes use `x = (code - 2048) * 16`. The fixture includes weak signals, overload, missing samples, aliases and noise. It contains no measurements or reference frames.
+
+Each window spans 1,024 slots. A gap advances phase but contributes no sample or clip indication. Multiply by the nearest integers to `32767 cos(2πk/64)` and `−32767 sin(2πk/64)`. The little-endian frame holds signed 42-bit I and Q, an 11-bit gap count and one clip bit, from low to high. [scalar.c](src/scalar.c) uses tabulated coefficients. [verify.py](verify.py) bins the samples by phase, regenerates a cosine table and accumulates with Python integers. Neither reference supplies receiver input.
+
+The arithmetic check requires exact frames and tags. For complete, unclipped, nonzero windows, wrapped error against `atan2(Q,I)` must be at most 1e−10 degrees. The angle describes the ADC projection. For example, a −23° model input gives about 118.902290° at the ADC in `exact` window 2 after front-end phase shift.
+
+| Status | Interpretation |
+|---|---|
+| SUPPRESSED | Batch check failed. No angle callback. |
+| WITHHELD | Verified frame with at least one gap or a clip. |
+| UNDEFINED_ZERO | Both projections are zero. |
+| UNTRUSTED_WEAK | Mathematical angle exists but `2 hypot(I,Q)/(32767 × 1024) < 1` peak code. |
+| UNCALIBRATED | Mathematical phase, no absolute calibration. |
+
+## Fixtures and negative controls
+
+All indices start at zero. [run.py](run.py) compiles both RTL cores separately and invokes [capture.sv](src/capture.sv) with synthetic samples only. Each capture must produce 82,158 cycles, 80 stalled cycles, 192 handshake bytes, eight pair commits and 88 recorded MMIO service transactions. The testbench issues one slot every five cycles. The host cannot feed back into a completed capture.
+
+- `original` and `exact` use identical inputs. Four appended windows cover a three-impulse cancellation leaving (0, −1), 1,024 missing slots, a signed extreme pair and a negative extreme. Window 12 must show −90° with a weak warning. Window 0 must remain blank. In windows 4 and 5, identical overload codes differ in the simulated clip flag. Window 5 illustrates a missed overload.
+- `probe` changes global slot 16 from −16 to zero and changes the payload and clip bit of an already missing slot at 6205. Only frame 0 may change, by ΔQ = −524272. A stale capture must disagree only there.
+- `extra` replaces the first six windows with impulses around the weak threshold and explicit gap and clip cases. In the downstream fault, transaction 20 changes from `R 16 00100000` to `R 16 00000000`. This erases bit 84 in window 3. Compare `extra.bus` and `erase_gap.bus`.
+- `upstream` changes slot 3073 from `-32768 1 1` to `0 0 0` **before** simulation. The new handshake digest must differ from `extra.proof` even with the same test ID. The complete bus and both receiver logs must equal the downstream fault byte for byte. Both guarded CLIs must accept this separate new capture.
+
+The [C bridge](src/replay.c) checks operation order, addresses and write values. The [queue](src/rx.c) uses 208 bytes, draining two records after segment seven and the rest after segment eight. Mode 13 stores 13 or 14 bytes per frame, mode 14 always stores 14. Both apply the same plausibility checks. Cumulative bytes written can exceed capacity.
+
+[guard.py](guard.py) seals committed source handshake bytes before fault injection. Its SHA-256 input contains the fixed protocol prefix `L1/guard/v2` followed by a null byte, eight identity bytes, a little-endian 32-bit count and, per frame, a 32-bit ordinal, 16-bit pair tag and 12 payload bytes. Tags assume reset followed by eight consecutive two-frame commits. Only the low 16 bits of the tag read survive the receiver. The digest does not cover every bus field. It adds 32 bytes to 192 bytes of payload, plus eight if the identity travels separately. The display waits for the final queue statistics.
+
+The original 22 CLI checks require six successful batches and 16 refusals. The paired API tests verify zero callbacks on refusal. Two more calls cover upstream substitution. [tests_gate.py](tests_gate.py) separately flips every payload bit, removes and duplicates each record, and tests malformed evidence and queue statistics. Those checks start after dequeue. [regression.py](regression.py) deliberately computes unprotected values for comparison. The standalone [display.py](display.py) has no fallback to that control.
+
+## Core area, separately measured in synthesis
+
+Earlier Yosys 0.66 (7f8fdfd8) mapping of the two bare cores used `synth_ice40 -device u -dsp -top lockin_core`. Public RTL has the same logic, with comments and line endings cleaned up. The default experiment does no synthesis. For an optional comparison with a separately installed Yosys, run each module on its own.
+
+```sh
+yosys -p "read_verilog src/original.v; synth_ice40 -device u -dsp -top lockin_core; check -assert; stat"
+yosys -p "read_verilog src/exact.v; synth_ice40 -device u -dsp -top lockin_core; check -assert; stat"
+```
+
+| Bare core | LUT4 | Flip-flops | Carry | MAC16 |
+|---|---:|---:|---:|---:|
+| [Original](src/original.v) | 338 | 303 | 100 | 1 |
+| [Shared ROM](src/exact.v) | 286 | 267 | 98 | 1 |
+
+The shared ROM uses a quarter-cycle offset for Q. Products keep all 32 bits. For any prefix, `1024 × 32768 × 32767 < 2^40` bounds the magnitude of each sum, so 41 signed bits suffice before sign extension to 42. Only N = 1024 is supported here. These counts exclude the peripheral and host. No placement, routing or board frequency was verified. The timing model omitted the DSP multiplication path. Passing final frames also cannot exclude transient internal errors that cancel before output.
+
+## Provenance and source checks
+
+The RTL, host programs, coefficients, synthetic samples, tests and generated demo are project artifacts developed with AI assistance. No third-party CPU, analog device model, cell library, recorded waveform, simulator or compiler is bundled. The byte-port naming describes the interface only. No tapeout or vendor endorsement is implied. No open-source license has been granted.
+
+`python integrity.py` verifies the Python and src files against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. No historical captures or external project paths are used as inputs.
