@@ -33,6 +33,14 @@ The [C bridge](src/replay.c) checks operation order, addresses and write values.
 
 The original 22 CLI checks require six successful batches and 16 refusals. The paired API tests verify zero callbacks on refusal. Two more calls cover upstream substitution. [tests_gate.py](tests_gate.py) separately flips every payload bit, removes and duplicates each record, and tests malformed evidence and queue statistics. Those checks start after dequeue. [regression.py](regression.py) deliberately computes unprotected values for comparison. The standalone [display.py](display.py) has no fallback to that control.
 
+## Checking the shared ROM core
+
+Run `python -ISB -u formal/check.py "../new formal run"` with Yosys and Icarus on PATH. [Proof details](formal/README.md) give the assumptions, induction argument and negative controls. The released [exact core](src/exact.v) is pinned byte for byte. The checks leave its logic intact and add observers to temporary copies.
+
+The SAT jobs use arbitrary initial register values, with no assumptions about data or backpressure. A reset establishes the legal state. Ten single-transition properties cover reset, control, outstanding slots, quality flags and arithmetic. One additional four-edge check follows the two products of an accepted slot through retirement if reset does not interrupt it. The script audits signed multiplier wiring and checks each axis at every prefix length. The argument joining these lemmas across 1,024 slots is written out. There is no unbounded machine proof of the full system or guarantee of progress under permanent backpressure.
+
+Ten SAT witnesses have matching coverage in reset-started simulation. Across 13 mutations, 12 require SAT counterexamples and the unsigned multiplier is caught by the structural check. The simulation accepts 2,048 slots, transfers one frame and flushes the other on reset. In separate runs, Q changes by +5 on edge 69 or −1 on edge 8196 and recovers one clock later. Both completed frames still match. The observer prints core signals as `{I,Q,gaps,clip}` from high to low. The [byte adapter](src/tt_um_l1_byte.v) serializes `{clip,gaps,Q,I}` starting at the low byte. Compare fields when reading the two logs.
+
 ## Core area, separately measured in synthesis
 
 Earlier Yosys 0.66 (7f8fdfd8) mapping of the two bare cores used `synth_ice40 -device u -dsp -top lockin_core`. Public RTL has the same logic, with comments and line endings cleaned up. The default experiment does no synthesis. For an optional comparison with a separately installed Yosys, run each module on its own.
@@ -47,10 +55,10 @@ yosys -p "read_verilog src/exact.v; synth_ice40 -device u -dsp -top lockin_core;
 | [Original](src/original.v) | 338 | 303 | 100 | 1 |
 | [Shared ROM](src/exact.v) | 286 | 267 | 98 | 1 |
 
-The shared ROM uses a quarter-cycle offset for Q. Products keep all 32 bits. For any prefix, `1024 × 32768 × 32767 < 2^40` bounds the magnitude of each sum, so 41 signed bits suffice before sign extension to 42. Only N = 1024 is supported here. These counts exclude the peripheral and host. No placement, routing or board frequency was verified. The timing model omitted the DSP multiplication path. Passing final frames also cannot exclude transient internal errors that cancel before output.
+The shared ROM uses a quarter-cycle offset for Q. Products keep all 32 bits. For any prefix, `1024 × 32768 × 32767 < 2^40` bounds the magnitude of each sum, so 41 signed bits suffice before sign extension to 42. Only N = 1024 is supported here. These bare-core counts exclude any test wrapper, peripheral and host. The timing model omitted the DSP multiplication path. No board frequency has been measured.
 
 ## Provenance and source checks
 
 The RTL, host programs, coefficients, synthetic samples, tests and generated demo are project artifacts developed with AI assistance. No third-party CPU, analog device model, cell library, recorded waveform, simulator or compiler is bundled. The byte-port naming describes the interface only. No tapeout or vendor endorsement is implied. No open-source license has been granted.
 
-`python integrity.py` verifies the Python and src files against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. No historical captures or external project paths are used as inputs.
+`python integrity.py` verifies the top-level Python files and the contents of `src/` and `formal/` against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. No historical captures or external project paths are used as inputs.

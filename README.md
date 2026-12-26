@@ -48,6 +48,16 @@ python display.py EXTRA001 13 "../new run/upstream.proof" "../new run/upstream_1
 
 All inputs are synthetic. A testbench drives MMIO and a file bridge feeds the host. No board, processor firmware, physical calibration or real-time guarantee is involved.
 
+## Optional core checks
+
+Can a wrong internal value leave a correct frame? In the [formal checks](formal/README.md), a deliberately injected Q error lasts one clock and disappears before delivery. The edge checks flag both the error and its recovery. With Yosys, Icarus and Python on PATH, run
+
+```sh
+python -ISB -u formal/check.py "../new formal run"
+```
+
+The solver checks ten one-step properties and one four-edge slot calculation. A reset-started simulation reaches all ten cover points. The [window argument](VALIDATION.md#checking-the-shared-rom-core) combines these results with integer bounds. This scope ends at the core interface.
+
 ## Authorship and use
 
 AI assisted with the RTL, software, synthetic fixtures, test design, execution, review and documentation. The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted.
