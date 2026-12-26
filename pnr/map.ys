@@ -1,0 +1,21 @@
+# Map the requested bare core, then map a black-box fixture independently.
+read_verilog lockin_core.v
+synth_ice40 -device u -dsp -top lockin_core
+check -assert
+stat
+write_verilog -noattr -noexpr gate.v
+write_json core.json
+design -stash core_design
+read_verilog -lib lockin_core.v
+read_verilog probe.v
+synth_ice40 -device u -dsp -top probe
+check -assert
+write_json shell.json
+delete =lockin_core
+design -copy-from core_design lockin_core
+hierarchy -check -top probe
+flatten -noscopeinfo
+check -assert
+stat
+write_json probe.json
+write_verilog -noattr -noexpr mapped.v

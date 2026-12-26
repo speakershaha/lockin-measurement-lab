@@ -1,0 +1,1195 @@
+{
+  "report": {
+    "critical_paths": [
+      {
+        "from": "posedge clk$SB_IO_IN_$glb_clk",
+        "path": [
+          {
+            "delay": 1.3899999856948853,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "type": "clk-to-q"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "net": "core.idx[2]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "I1"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2309999465942383,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "I1"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O[1]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O[1]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.056999921798706,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O[2]",
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "can_offer$SB_IO_OUT",
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "O"
+            },
+            "net": "core.in_valid_SB_LUT4_I2_O[1]",
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.056999921798706,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "core.aq_SB_DFFESR_Q_E[1]",
+            "to": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.428999900817871,
+            "from": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "O"
+            },
+            "net": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_O",
+            "to": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.10000000149011612,
+            "from": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "to": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "type": "setup"
+          }
+        ],
+        "to": "posedge clk$SB_IO_IN_$glb_clk"
+      },
+      {
+        "from": "<async>",
+        "path": [
+          {
+            "delay": 0,
+            "from": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "to": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "type": "source"
+          },
+          {
+            "delay": 2.9519999027252197,
+            "from": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "net": "take$SB_IO_IN",
+            "to": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "I2"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2050000429153442,
+            "from": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "I2"
+            },
+            "to": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "O"
+            },
+            "net": "core.out_ready_SB_LUT4_I2_O[2]",
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I2"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2050000429153442,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I2"
+            },
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 2.4089999198913574,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "can_offer$SB_IO_OUT",
+            "to": {
+              "cell": "can_offer$sb_io",
+              "loc": [
+                5,
+                0
+              ],
+              "port": "D_OUT_0"
+            },
+            "type": "routing"
+          }
+        ],
+        "to": "<async>"
+      },
+      {
+        "from": "<async>",
+        "path": [
+          {
+            "delay": 0,
+            "from": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "to": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "type": "source"
+          },
+          {
+            "delay": 2.9519999027252197,
+            "from": {
+              "cell": "take$sb_io",
+              "loc": [
+                9,
+                0
+              ],
+              "port": "D_IN_0"
+            },
+            "net": "take$SB_IO_IN",
+            "to": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "I2"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2050000429153442,
+            "from": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "I2"
+            },
+            "to": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.out_ready_SB_LUT4_I2_LC",
+              "loc": [
+                5,
+                4
+              ],
+              "port": "O"
+            },
+            "net": "core.out_ready_SB_LUT4_I2_O[2]",
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I2"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2050000429153442,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I2"
+            },
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "can_offer$SB_IO_OUT",
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_LC",
+              "loc": [
+                3,
+                2
+              ],
+              "port": "O"
+            },
+            "net": "core.in_valid_SB_LUT4_I2_O[1]",
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.056999921798706,
+            "from": {
+              "cell": "core.in_valid_SB_LUT4_I2_O_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "core.aq_SB_DFFESR_Q_E[1]",
+            "to": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.428999900817871,
+            "from": {
+              "cell": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "O"
+            },
+            "net": "core.state_SB_DFF_Q_3_D_SB_LUT4_O_I3_SB_LUT4_I3_1_O",
+            "to": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.10000000149011612,
+            "from": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "to": {
+              "cell": "core.coeff$func$lockin_core.v:91$1.$result_SB_LUT4_O_10_LC",
+              "loc": [
+                2,
+                8
+              ],
+              "port": "CEN"
+            },
+            "type": "setup"
+          }
+        ],
+        "to": "posedge clk$SB_IO_IN_$glb_clk"
+      },
+      {
+        "from": "posedge clk$SB_IO_IN_$glb_clk",
+        "path": [
+          {
+            "delay": 1.3899999856948853,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "type": "clk-to-q"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_D_SB_LUT4_O_2_LC",
+              "loc": [
+                2,
+                9
+              ],
+              "port": "O"
+            },
+            "net": "core.idx[2]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "I1"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 1.2309999465942383,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "I1"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_O_LC",
+              "loc": [
+                3,
+                10
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O[1]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 1.7610000371932983,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                3,
+                9
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O[1]",
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 3.056999921798706,
+            "from": {
+              "cell": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC",
+              "loc": [
+                4,
+                8
+              ],
+              "port": "O"
+            },
+            "net": "core.idx_SB_DFFESR_Q_4_D_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O[2]",
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I3"
+            },
+            "type": "routing"
+          },
+          {
+            "delay": 0.8740000128746033,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "I3"
+            },
+            "to": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "type": "logic"
+          },
+          {
+            "delay": 2.4089999198913574,
+            "from": {
+              "cell": "core.in_ready_SB_LUT4_O_LC",
+              "loc": [
+                4,
+                3
+              ],
+              "port": "O"
+            },
+            "net": "can_offer$SB_IO_OUT",
+            "to": {
+              "cell": "can_offer$sb_io",
+              "loc": [
+                5,
+                0
+              ],
+              "port": "D_OUT_0"
+            },
+            "type": "routing"
+          }
+        ],
+        "to": "<async>"
+      }
+    ],
+    "fmax": {
+      "clk$SB_IO_IN_$glb_clk": {
+        "achieved": 38.0040283203125,
+        "constraint": 12
+      }
+    },
+    "utilization": {
+      "ICESTORM_DSP": {
+        "available": 8,
+        "used": 1
+      },
+      "ICESTORM_HFOSC": {
+        "available": 1,
+        "used": 0
+      },
+      "ICESTORM_LC": {
+        "available": 5280,
+        "used": 534
+      },
+      "ICESTORM_LFOSC": {
+        "available": 1,
+        "used": 0
+      },
+      "ICESTORM_PLL": {
+        "available": 1,
+        "used": 0
+      },
+      "ICESTORM_RAM": {
+        "available": 30,
+        "used": 0
+      },
+      "ICESTORM_SPRAM": {
+        "available": 4,
+        "used": 0
+      },
+      "IO_I3C": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_GB": {
+        "available": 8,
+        "used": 6
+      },
+      "SB_I2C": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_IO": {
+        "available": 39,
+        "used": 10
+      },
+      "SB_LEDDA_IP": {
+        "available": 1,
+        "used": 0
+      },
+      "SB_RGBA_DRV": {
+        "available": 1,
+        "used": 0
+      },
+      "SB_SPI": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_WARMBOOT": {
+        "available": 1,
+        "used": 0
+      }
+    }
+  },
+  "settings": {
+    "arch.name": "ice40",
+    "arch.type": "up5k",
+    "arch.package": "sg48",
+    "placer": "heap",
+    "router": "router1"
+  },
+  "arguments": [
+    "--up5k",
+    "--package",
+    "sg48",
+    "--freq",
+    "12",
+    "--seed",
+    "1",
+    "--threads",
+    "1",
+    "--placer",
+    "heap",
+    "--router",
+    "router1",
+    "--pcf",
+    "probe.pcf",
+    "--json",
+    "probe.json",
+    "--asc",
+    "probe.asc",
+    "--write",
+    "routed.json",
+    "--report",
+    "report.json",
+    "--detailed-timing-report"
+  ],
+  "pins": {
+    "shift_out": "X7/Y0/io0",
+    "clk": "X12/Y31/io1",
+    "available": "X6/Y0/io1",
+    "bit_out": "X9/Y31/io0",
+    "rst": "X9/Y0/io0",
+    "take": "X9/Y0/io1",
+    "shift_in": "X6/Y0/io0",
+    "offer": "X7/Y0/io1",
+    "can_offer": "X5/Y0/io0",
+    "bit_in": "X8/Y0/io0"
+  },
+  "packing": {
+    "LUT4 only": 149,
+    "LUT4 and DFF": 235,
+    "DFF only": 146,
+    "CARRY only": 1
+  },
+  "asc_sha256": "2ca9557f8c33dc45a89a0bb3a95e69dcd8e8b4e382cee1b462f48b0fd328dbf7",
+  "cells": {
+    "ICESTORM_LC": 534,
+    "SB_GB": 6,
+    "ICESTORM_DSP": 1,
+    "SB_IO": 10
+  },
+  "clock": "clk$SB_IO_IN_$glb_clk",
+  "ffs": 381,
+  "core_ffs": 267,
+  "mapping": {
+    "core": [
+      286,
+      267,
+      98,
+      1
+    ],
+    "shell": [
+      98,
+      114,
+      0,
+      0
+    ],
+    "merged": [
+      384,
+      381,
+      98,
+      1
+    ],
+    "checked_cells": 864,
+    "gate_sha256": "d8883c1775caeff28f3fcac4e6821039e517cff28f9c1718771d063421b2c978",
+    "fixture_sha256": "65aa9a1993f66d5442569a6606c8da0330f2fe1d822059a25e655e6eb108f3b4",
+    "pcf_sha256": "929a088fb46e375ba2f3217a9b041ec09709e501bc26210db832ab8620557be3",
+    "dsp": "comb_signed_16x16",
+    "ports": 10
+  },
+  "windows": [
+    "window 0 00000000003ffffff8001000",
+    "window 1 003bbe34e8bff6341d043039",
+    "window 2 000000000000000000000800"
+  ],
+  "log": [
+    "Info: Checksum: 0xebc25898",
+    "Info: \t         ICESTORM_LC:     534/   5280    10%",
+    "Info: \t        ICESTORM_RAM:       0/     30     0%",
+    "Info: \t               SB_IO:      10/     39    25%",
+    "Info: \t               SB_GB:       6/      8    75%",
+    "Info: \t        ICESTORM_PLL:       0/      1     0%",
+    "Info: \t        ICESTORM_DSP:       1/      8    12%",
+    "Info: \t      ICESTORM_HFOSC:       0/      1     0%",
+    "Info: \t      ICESTORM_LFOSC:       0/      1     0%",
+    "Info: \t      ICESTORM_SPRAM:       0/      4     0%",
+    "Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 37.43 MHz (PASS at 12.00 MHz)",
+    "Info: Max delay <async>                       -> <async>                      : 10.52 ns",
+    "Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 22.09 ns",
+    "Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 16.48 ns",
+    "Info: Checksum: 0x41089efb",
+    "Info: Routing complete.",
+    "Info: Checksum: 0x25666fe5",
+    "Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):",
+    "Info: 7.97 ns logic, 18.35 ns routing",
+    "Info: Critical path report for cross-domain path '<async>' -> '<async>':",
+    "Info: 2.41 ns logic, 7.12 ns routing",
+    "Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':",
+    "Info: 5.13 ns logic, 14.72 ns routing",
+    "Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':",
+    "Info: 5.24 ns logic, 10.75 ns routing",
+    "Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 38.00 MHz (PASS at 12.00 MHz)",
+    "Info: Max delay <async>                       -> <async>                      : 9.53 ns",
+    "Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 19.85 ns",
+    "Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 15.99 ns",
+    "Info: Program finished normally."
+  ],
+  "dsp": {
+    "cell": "core.mul_SB_MAC16_O_DSP",
+    "bel": "X0/Y5/mac16_0",
+    "parameters": {
+      "B_SIGNED": "00000000000000000000000000000001",
+      "A_SIGNED": "00000000000000000000000000000001",
+      "MODE_8x8": "0",
+      "BOTADDSUB_CARRYSELECT": "00",
+      "BOTADDSUB_UPPERINPUT": "0",
+      "BOTADDSUB_LOWERINPUT": "00",
+      "BOTOUTPUT_SELECT": "11",
+      "TOPADDSUB_CARRYSELECT": "00",
+      "TOPADDSUB_UPPERINPUT": "0",
+      "TOPADDSUB_LOWERINPUT": "00",
+      "TOPOUTPUT_SELECT": "11",
+      "PIPELINE_16x16_MULT_REG2": "0",
+      "PIPELINE_16x16_MULT_REG1": "0",
+      "BOT_8x8_MULT_REG": "0",
+      "TOP_8x8_MULT_REG": "0",
+      "D_REG": "0",
+      "B_REG": "0",
+      "A_REG": "0",
+      "C_REG": "0",
+      "NEG_TRIGGER": "0"
+    },
+    "clock": [],
+    "routed_data_pins": 64,
+    "timing_records": 464,
+    "as_driver": 0,
+    "as_sink": 0
+  }
+}

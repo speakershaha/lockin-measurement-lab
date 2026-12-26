@@ -1,0 +1,2 @@
+original 60 MHz separate reroute, exit 1, identical ASC to 12 MHz: True | ERROR: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 35.40 MHz (FAIL at 60.00 MHz)
+exact 60 MHz separate reroute, exit 1, identical ASC to 12 MHz: True | ERROR: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 38.00 MHz (FAIL at 60.00 MHz)

@@ -58,6 +58,12 @@ python -ISB -u formal/check.py "../new formal run"
 
 The solver checks ten one-step properties and one four-edge slot calculation. A reset-started simulation reaches all ten cover points. The [window argument](VALIDATION.md#checking-the-shared-rom-core) combines these results with integer bounds. This scope ends at the core interface.
 
+## Optional FPGA layout comparison
+
+Run `python -ISB pnr/audit.py` to check the saved UP5K SG48 reports and four negative controls. The [rebuild instructions](pnr/README.md) cover mapping, gate simulation and routing with separately supplied tools.
+
+The shared ROM reduced bare-core LUT4s from 338 to 286. With the same serial fixture, the two layouts used 593 and 534 packed logic cells. Both passed the 12 MHz check on modeled paths and failed at 60 MHz. **The timing report omits the combinational DSP path.** These results cannot establish a safe board clock.
+
 ## Authorship and use
 
 AI assisted with the RTL, software, synthetic fixtures, test design, execution, review and documentation. The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted.

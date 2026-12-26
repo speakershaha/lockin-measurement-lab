@@ -57,8 +57,16 @@ yosys -p "read_verilog src/exact.v; synth_ice40 -device u -dsp -top lockin_core;
 
 The shared ROM uses a quarter-cycle offset for Q. Products keep all 32 bits. For any prefix, `1024 × 32768 × 32767 < 2^40` bounds the magnitude of each sum, so 41 signed bits suffice before sign extension to 42. Only N = 1024 is supported here. These bare-core counts exclude any test wrapper, peripheral and host. The timing model omitted the DSP multiplication path. No board frequency has been measured.
 
+## Placement and routing with a serial fixture
+
+The [UP5K SG48 comparison](pnr/README.md) routes both cores with the same ten-pin fixture, pin assignments, placer, router and seed. Run `python -ISB pnr/audit.py` to inspect the archived evidence. The separate rebuild uses external tools and a device database. It also checks the mapped design with three synthetic windows per core in zero-delay gate simulation.
+
+The fixture adds 98 LUT4s and 114 flip-flops before packing. After packing, the two complete fixtures use 593 and 534 logic cells respectively. A packed logic cell may combine a LUT and a flip-flop, so its count cannot be compared directly to the bare LUT4 counts. Neither fixture includes the MMIO subsystem.
+
+The longest reported same-clock paths take 28.246 ns and 26.313 ns. Both layouts pass the modeled 12 MHz check and both [60 MHz reroutes fail timing](pnr/evidence/stress.txt). Each MAC16 has all 64 data pins routed, yet neither detailed report has a DSP driver or sink timing record. The reported 35.403 and 38.004 MHz apply only to covered paths. This leaves the combinational multiply path, full-system timing and hardware operation unverified.
+
 ## Provenance and source checks
 
 The RTL, host programs, coefficients, synthetic samples, tests and generated demo are project artifacts developed with AI assistance. No third-party CPU, analog device model, cell library, recorded waveform, simulator or compiler is bundled. The byte-port naming describes the interface only. No tapeout or vendor endorsement is implied. No open-source license has been granted.
 
-`python integrity.py` verifies the top-level Python files and the contents of `src/` and `formal/` against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. No historical captures or external project paths are used as inputs.
+`python integrity.py` verifies top-level Python files and files in `src/`, `formal/`, `pnr/` and `pnr/evidence/` against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. The main experiment uses no historical captures or external project paths as inputs.

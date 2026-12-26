@@ -1,0 +1,11 @@
+# Benchmark pinout only; not a board programming file.
+set_io clk 35
+set_io rst 4
+set_io bit_in 2
+set_io shift_in 47
+set_io offer 45
+set_io take 3
+set_io shift_out 48
+set_io can_offer 46
+set_io available 44
+set_io bit_out 43

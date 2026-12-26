@@ -5,7 +5,8 @@ import hashlib
 HOME = Path(__file__).resolve().parent
 
 def sources():
-    return {f.relative_to(HOME).as_posix() for pattern in ('*.py','src/*','formal/*')
+    patterns = ('*.py','src/*','formal/*','pnr/*','pnr/evidence/*')
+    return {f.relative_to(HOME).as_posix() for pattern in patterns
             for f in HOME.glob(pattern) if f.is_file()}
 
 def checksum(name):
