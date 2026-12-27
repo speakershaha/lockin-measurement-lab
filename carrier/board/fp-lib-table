@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+ (lib (name "L1")(type "KiCad")(uri "${KIPRJMOD}/L1.pretty")(options "")(descr "L1 review footprints")))

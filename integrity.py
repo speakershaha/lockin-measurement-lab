@@ -5,9 +5,11 @@ import hashlib
 HOME = Path(__file__).resolve().parent
 
 def sources():
-    patterns = ('*.py','src/*','formal/*','pnr/*','pnr/evidence/*')
+    patterns = ('*.py', 'src/*', 'formal/*', 'pnr/**/*', 'overload/**/*',
+                'carrier/**/*', 'figures/**/*', '*.md', 'demo.html', '.gitattributes', '.gitignore')
     return {f.relative_to(HOME).as_posix() for pattern in patterns
-            for f in HOME.glob(pattern) if f.is_file()}
+            for f in HOME.glob(pattern) if f.is_file()
+            and '__pycache__' not in f.parts and f.suffix not in ('.pyc','.pyo')}
 
 def checksum(name):
     data = (HOME/name).read_bytes()
@@ -24,7 +26,10 @@ def validate(all_files=False):
         entries[name] = digest
     names = {'guard.py','display.py','verify.py','baseline.py','integrity.py'}
     if all_files:
-        names |= sources() | entries.keys()
+        found = sources()
+        if found != set(entries):
+            raise ValueError('source inventory mismatch: '+str(sorted(found ^ set(entries))))
+        names |= found
     for name in sorted(names):
         if checksum(name) != entries.get(name):
             raise ValueError('source mismatch: '+name)

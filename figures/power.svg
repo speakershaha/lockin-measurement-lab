@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 562" width="1160" height="562" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Why a clean ERC can miss an unpowered front end</title><desc id="desc">R91 is the fitted power link. ERC alone cannot tell if it was populated. Deliberately moving its second pad triggers DRC and parity errors.</desc>
+<rect x="0" y="0" width="1160" height="562" rx="0" fill="#f8fbfc"/>
+<rect x="0" y="0" width="1160" height="6" rx="0" fill="#08776e"/>
+<text x="38" y="42" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">03    /    BOARD CHECKS     •     KiCad 10.0.8</text>
+<text x="1122" y="42" font-size="17" fill="#486375" font-weight="700" text-anchor="end">LOCK-IN    /    L1</text>
+<text x="36" y="92" font-size="36" fill="#112b40" font-weight="700" text-anchor="start">Why a clean ERC can miss an unpowered front end</text>
+<path d="M38 117L1122 117" stroke="#ccdae0" stroke-width="1"/>
+<rect x="38" y="177" width="240" height="91" rx="7" fill="#112b40"/>
+<text x="158.0" y="214" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">A90.36</text>
+<text x="158.0" y="244" font-size="17" fill="#c0d9df" font-weight="400" text-anchor="middle">Pico H   /   3V3_OUT</text>
+<rect x="444" y="177" width="236" height="91" rx="7" fill="#112b40"/>
+<text x="562.0" y="214" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">R91    •    0 Ω</text>
+<text x="562.0" y="244" font-size="17" fill="#c0d9df" font-weight="400" text-anchor="middle">Both pins passive</text>
+<rect x="852" y="177" width="270" height="91" rx="7" fill="#112b40"/>
+<text x="987.0" y="214" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">U31.8</text>
+<text x="987.0" y="244" font-size="17" fill="#c0d9df" font-weight="400" text-anchor="middle">TLV9062   /   V+</text>
+<path d="M278 222L444 222" stroke="#08776e" stroke-width="4"/>
+<text x="361.0" y="207" font-size="18" fill="#08776e" font-weight="700" text-anchor="middle">PICO_3V3</text>
+<path d="M680 222L852 222" stroke="#08776e" stroke-width="4"/>
+<text x="766.0" y="207" font-size="18" fill="#08776e" font-weight="700" text-anchor="middle">+3V3</text>
+<path d="M711 222L711 159" stroke="#08776e" stroke-width="3"/>
+<text x="764" y="149" font-size="17" fill="#08776e" font-weight="700" text-anchor="middle">Conditional supply flag</text>
+<text x="38" y="324" font-size="16" fill="#486375" font-weight="700" text-anchor="start">DESIGN CASE</text>
+<text x="410" y="324" font-size="16" fill="#486375" font-weight="700" text-anchor="start">NATIVE RESULT</text>
+<text x="773" y="324" font-size="16" fill="#486375" font-weight="700" text-anchor="start">INDEPENDENT CHECK</text>
+<path d="M38 338L1122 338" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="367" font-size="20" fill="#17394d" font-weight="700" text-anchor="start">Default assembly</text>
+<text x="410" y="367" font-size="19" fill="#17394d" font-weight="400" text-anchor="start">ERC and DRC clean</text>
+<text x="773" y="367" font-size="19" fill="#08776e" font-weight="700" text-anchor="start">BOM and net roles agree</text>
+<path d="M38 391L1122 391" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="420" font-size="20" fill="#17394d" font-weight="700" text-anchor="start">R91 marked DNP</text>
+<text x="410" y="420" font-size="19" fill="#17394d" font-weight="400" text-anchor="start">0 ERC violations</text>
+<text x="773" y="420" font-size="19" fill="#bb491c" font-weight="700" text-anchor="start">Reject missing link</text>
+<path d="M38 444L1122 444" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="473" font-size="20" fill="#17394d" font-weight="700" text-anchor="start">R91.2 on wrong rail</text>
+<text x="410" y="473" font-size="19" fill="#17394d" font-weight="400" text-anchor="start">4 DRC violations, 1 open</text>
+<text x="773" y="473" font-size="19" fill="#bb491c" font-weight="700" text-anchor="start">1 net conflict</text>
+<path d="M38 504L1122 504" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="540" font-size="18" fill="#486375" font-weight="400" text-anchor="start">With R91 absent and R92 fitted, the ADC path remains connected. No physical power or protection test was performed.</text>
+</svg>

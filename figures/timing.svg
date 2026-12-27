@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 562" width="1160" height="562" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Trading logic cells for a traceable multiplier path</title><desc id="desc">Logic-cell usage includes a serial fixture. The timing traces cover the LUT multiplier only.</desc>
+<rect x="0" y="0" width="1160" height="562" rx="0" fill="#f8fbfc"/>
+<rect x="0" y="0" width="1160" height="6" rx="0" fill="#08776e"/>
+<text x="38" y="42" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">02    /    UP5K SG48     •     SEED 1     •     12 MHz</text>
+<text x="1122" y="42" font-size="17" fill="#486375" font-weight="700" text-anchor="end">LOCK-IN    /    L1</text>
+<text x="36" y="92" font-size="36" fill="#112b40" font-weight="700" text-anchor="start">Trading logic cells for a traceable multiplier path</text>
+<path d="M38 117L1122 117" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="162" font-size="21" fill="#112b40" font-weight="700" text-anchor="start">Packed logic cells</text>
+<text x="615" y="162" font-size="21" fill="#112b40" font-weight="700" text-anchor="start">LUT multiplier path   /   ns</text>
+<rect x="39" y="188" width="18" height="12" rx="0" fill="#486375"/>
+<text x="66" y="201" font-size="18" fill="#486375" font-weight="700" text-anchor="start">DSP</text>
+<rect x="159" y="188" width="18" height="12" rx="0" fill="#08776e"/>
+<text x="186" y="201" font-size="18" fill="#08776e" font-weight="700" text-anchor="start">LUT + carry</text>
+<rect x="616" y="188" width="18" height="12" rx="0" fill="#08776e"/>
+<text x="643" y="201" font-size="18" fill="#08776e" font-weight="700" text-anchor="start">Routing</text>
+<rect x="776" y="188" width="18" height="12" rx="0" fill="#bb491c"/>
+<text x="803" y="201" font-size="18" fill="#bb491c" font-weight="700" text-anchor="start">Other delay</text>
+<path d="M572 145L572 482" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="251" font-size="20" fill="#112b40" font-weight="700" text-anchor="start">Shared ROM</text>
+<text x="524" y="251" font-size="18" fill="#08776e" font-weight="700" text-anchor="end">+752 LC</text>
+<rect x="38" y="265" width="160.2" height="22" rx="0" fill="#486375"/>
+<text x="208.2" y="283" font-size="18" fill="#486375" font-weight="700" text-anchor="start">534</text>
+<rect x="38" y="299" width="385.8" height="22" rx="0" fill="#08776e"/>
+<text x="433.8" y="317" font-size="18" fill="#08776e" font-weight="700" text-anchor="start">1286</text>
+<text x="615" y="251" font-size="21" fill="#112b40" font-weight="700" text-anchor="start">38.567 ns</text>
+<text x="1114" y="251" font-size="18" fill="#486375" font-weight="400" text-anchor="end">25.929 MHz</text>
+<rect x="615" y="265" width="277.68000054359436" height="27" rx="0" fill="#08776e"/>
+<rect x="892.6800005435944" y="265" width="185.12400126457214" height="27" rx="0" fill="#bb491c"/>
+<text x="615" y="321" font-size="18" fill="#17394d" font-weight="400" text-anchor="start">23.140 routing    +    15.427 other</text>
+<text x="38" y="387" font-size="20" fill="#112b40" font-weight="700" text-anchor="start">Original ROM</text>
+<text x="524" y="387" font-size="18" fill="#08776e" font-weight="700" text-anchor="end">+754 LC</text>
+<rect x="38" y="401" width="177.9" height="22" rx="0" fill="#486375"/>
+<text x="225.9" y="419" font-size="18" fill="#486375" font-weight="700" text-anchor="start">593</text>
+<rect x="38" y="435" width="404.09999999999997" height="22" rx="0" fill="#08776e"/>
+<text x="452.09999999999997" y="453" font-size="18" fill="#08776e" font-weight="700" text-anchor="start">1347</text>
+<text x="615" y="387" font-size="21" fill="#112b40" font-weight="700" text-anchor="start">38.711 ns</text>
+<text x="1114" y="387" font-size="18" fill="#486375" font-weight="400" text-anchor="end">25.832 MHz</text>
+<rect x="615" y="401" width="277.35599398612976" height="27" rx="0" fill="#08776e"/>
+<rect x="892.3559939861298" y="401" width="187.17600059509277" height="27" rx="0" fill="#bb491c"/>
+<text x="615" y="457" font-size="18" fill="#17394d" font-weight="400" text-anchor="start">23.113 routing    +    15.598 other</text>
+<path d="M38 504L1122 504" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="540" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Both LUT paths run from weight[9] to product[31]. Both fail at 60 MHz. The hard DSP delay remains unmodeled.</text>
+</svg>

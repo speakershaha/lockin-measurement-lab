@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 562" width="1160" height="562" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">What the receiver can check</title><desc id="desc">Synthetic slots drive RTL. A separate handshake record is checked against host payloads.</desc>
+<rect x="0" y="0" width="1160" height="562" rx="0" fill="#f8fbfc"/>
+<rect x="0" y="0" width="1160" height="6" rx="0" fill="#08776e"/>
+<text x="38" y="42" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">06    /    DATA FLOW     •     SOFTWARE EXPERIMENT</text>
+<text x="1122" y="42" font-size="17" fill="#486375" font-weight="700" text-anchor="end">LOCK-IN    /    L1</text>
+<text x="36" y="92" font-size="36" fill="#112b40" font-weight="700" text-anchor="start">What the receiver can check</text>
+<path d="M38 117L1122 117" stroke="#ccdae0" stroke-width="1"/>
+<rect x="39" y="156" width="245" height="124" rx="7" fill="#112b40"/>
+<text x="161" y="193" font-size="23" fill="white" font-weight="700" text-anchor="middle">RC model</text>
+<text x="161" y="221" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">Synthetic ADC</text>
+<text x="161" y="249" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">64 kS/s</text>
+<path d="M284 218L316 218" stroke="#08776e" stroke-width="3"/>
+<path d="M316 218L308 213" stroke="#08776e" stroke-width="3"/>
+<path d="M316 218L308 223" stroke="#08776e" stroke-width="3"/>
+<rect x="318" y="156" width="245" height="124" rx="7" fill="#112b40"/>
+<text x="440" y="193" font-size="23" fill="white" font-weight="700" text-anchor="middle">Lock-in RTL</text>
+<text x="440" y="221" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">1,024 slots</text>
+<text x="440" y="249" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">I, Q and flags</text>
+<path d="M563 218L595 218" stroke="#08776e" stroke-width="3"/>
+<path d="M595 218L587 213" stroke="#08776e" stroke-width="3"/>
+<path d="M595 218L587 223" stroke="#08776e" stroke-width="3"/>
+<rect x="597" y="156" width="245" height="124" rx="7" fill="#112b40"/>
+<text x="719" y="193" font-size="23" fill="white" font-weight="700" text-anchor="middle">MMIO fixture</text>
+<text x="719" y="221" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">Bus trace</text>
+<text x="719" y="249" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">File bridge</text>
+<path d="M842 218L874 218" stroke="#08776e" stroke-width="3"/>
+<path d="M874 218L866 213" stroke="#08776e" stroke-width="3"/>
+<path d="M874 218L866 223" stroke="#08776e" stroke-width="3"/>
+<rect x="876" y="156" width="245" height="124" rx="7" fill="#112b40"/>
+<text x="998" y="193" font-size="23" fill="white" font-weight="700" text-anchor="middle">Host C</text>
+<text x="998" y="221" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">Two encodings</text>
+<text x="998" y="249" font-size="18" fill="#c9e0eb" font-weight="400" text-anchor="middle">Queue output</text>
+<path d="M440 263L440 307" stroke="#08776e" stroke-width="3"/>
+<path d="M440 307L712 307" stroke="#08776e" stroke-width="3"/>
+<path d="M712 307L712 355" stroke="#08776e" stroke-width="3"/>
+<path d="M712 355L707 347" stroke="#08776e" stroke-width="3"/>
+<path d="M712 355L717 347" stroke="#08776e" stroke-width="3"/>
+<text x="472" y="295" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">Source handshakes</text>
+<path d="M999 263L999 355" stroke="#08776e" stroke-width="3"/>
+<path d="M999 355L994 347" stroke="#08776e" stroke-width="3"/>
+<path d="M999 355L1004 347" stroke="#08776e" stroke-width="3"/>
+<text x="988" y="318" font-size="17" fill="#08776e" font-weight="700" text-anchor="end">192 B</text>
+<rect x="38" y="354" width="459" height="115" rx="7" fill="#f8e9de"/>
+<text x="57" y="389" font-size="20" fill="#bb491c" font-weight="700" text-anchor="start">Outside the evidence boundary</text>
+<text x="57" y="420" font-size="18" fill="#17394d" font-weight="400" text-anchor="start">Unflagged substitution or hidden overload</text>
+<text x="57" y="447" font-size="18" fill="#17394d" font-weight="400" text-anchor="start">can precede a perfectly consistent record.</text>
+<rect x="584" y="355" width="537" height="114" rx="7" fill="#dbeee9"/>
+<text x="852" y="390" font-size="21" fill="#08776e" font-weight="700" text-anchor="middle">Compare 16 frames to a trusted digest</text>
+<text x="852" y="423" font-size="19" fill="#17394d" font-weight="400" text-anchor="middle">Mismatch suppresses all 16 frames.</text>
+<text x="852" y="450" font-size="18" fill="#17394d" font-weight="400" text-anchor="middle">A match still requires per-frame checks.</text>
+<path d="M38 504L1122 504" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="540" font-size="18" fill="#486375" font-weight="400" text-anchor="start">The source proof is unsigned. The KiCad carrier and the FPGA timing fixture are separate design studies.</text>
+</svg>

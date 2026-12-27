@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 562" width="1160" height="562" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Same 0° readout, different evidence</title><desc id="desc">The same erased flag is detectable after capture and invisible before capture.</desc>
+<rect x="0" y="0" width="1160" height="562" rx="0" fill="#f8fbfc"/>
+<rect x="0" y="0" width="1160" height="6" rx="0" fill="#08776e"/>
+<text x="38" y="42" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">07    /    FAULT INJECTION     •     EXTRA001</text>
+<text x="1122" y="42" font-size="17" fill="#486375" font-weight="700" text-anchor="end">LOCK-IN    /    L1</text>
+<text x="36" y="92" font-size="36" fill="#112b40" font-weight="700" text-anchor="start">Same 0° readout, different evidence</text>
+<path d="M38 117L1122 117" stroke="#ccdae0" stroke-width="1"/>
+<text x="40" y="166" font-size="19" fill="#486375" font-weight="700" text-anchor="start">Window 3</text>
+<text x="395" y="166" font-size="19" fill="#486375" font-weight="700" text-anchor="start">Source gap</text>
+<text x="600" y="166" font-size="19" fill="#486375" font-weight="700" text-anchor="start">Legacy</text>
+<text x="826" y="166" font-size="19" fill="#486375" font-weight="700" text-anchor="start">Checked display</text>
+<rect x="38" y="182" width="1084" height="91" rx="5" fill="#e4f1ee"/>
+<text x="54" y="217" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Original missing slot</text>
+<text x="450" y="217" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">1</text>
+<text x="600" y="217" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Blank</text>
+<text x="826" y="217" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Blank</text>
+<text x="54" y="250" font-size="18" fill="#486375" font-weight="400" text-anchor="start">A valid gap blocks only the affected frame.</text>
+<rect x="38" y="283" width="1084" height="91" rx="5" fill="#e6edf4"/>
+<text x="54" y="318" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Gap erased in transit</text>
+<text x="450" y="318" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">1</text>
+<text x="600" y="318" font-size="22" fill="#bb491c" font-weight="700" text-anchor="start">0°</text>
+<text x="826" y="318" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Suppress batch</text>
+<text x="54" y="351" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Receiver bytes disagree with the source record.</text>
+<rect x="38" y="384" width="1084" height="91" rx="5" fill="#f8e9de"/>
+<text x="54" y="419" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">Zero inserted upstream</text>
+<text x="450" y="419" font-size="22" fill="#112b40" font-weight="700" text-anchor="start">0</text>
+<text x="600" y="419" font-size="22" fill="#bb491c" font-weight="700" text-anchor="start">0°</text>
+<text x="826" y="419" font-size="22" fill="#bb491c" font-weight="700" text-anchor="start">0°  /  undetected</text>
+<text x="54" y="452" font-size="18" fill="#486375" font-weight="400" text-anchor="start">The substituted sample is already in the source record.</text>
+<path d="M38 504L1122 504" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="540" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Rows 2 and 3 have identical bus and host bytes. I = 16,776,704 and Q = 0 in all three. No physical calibration.</text>
+</svg>

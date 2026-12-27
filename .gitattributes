@@ -1,2 +1,5 @@
 * text=auto eol=lf
 *.gz -text -diff
+overload/READY -text !eol whitespace=cr-at-eol
+overload/SHA256SUMS -text !eol whitespace=cr-at-eol
+overload/results.txt -text !eol whitespace=cr-at-eol

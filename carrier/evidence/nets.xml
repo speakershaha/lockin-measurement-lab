@@ -1,0 +1,190 @@
+<export version="E">
+<nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C37" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C38" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R91" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP95" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U31" pin="8" pinfunction="V+_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="/ADC0" class="Default">
+      <node ref="A90" pin="31" pinfunction="GP26_ADC0_31" pintype="input"/>
+      <node ref="R92" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/ADC_IN" class="Default">
+      <node ref="C36" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R37" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R92" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP91" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/AFE_AC" class="Default">
+      <node ref="C32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R33" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/AFE_DRV" class="Default">
+      <node ref="C34" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R37" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U31" pin="6" pinfunction="-INB_6" pintype="input"/>
+      <node ref="U31" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="6" name="/AFE_GAIN" class="Default">
+      <node ref="C33" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R34" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R35" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP94" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U31" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="7" name="/AFE_IN" class="Default">
+      <node ref="C32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J92" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/AFE_LP" class="Default">
+      <node ref="C35" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R36" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U31" pin="5" pinfunction="+INB_5" pintype="input"/>
+    </net>
+    <net code="9" name="/AFE_MID" class="Default">
+      <node ref="C31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP93" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U31" pin="3" pinfunction="+INA_3" pintype="input"/>
+    </net>
+    <net code="10" name="/AFE_SK" class="Default">
+      <node ref="C34" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R35" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R36" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/AFE_SUM" class="Default">
+      <node ref="C33" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R33" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R34" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U31" pin="2" pinfunction="-INA_2" pintype="input"/>
+    </net>
+    <net code="12" name="/GND" class="Default">
+      <node ref="A90" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="A90" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="A90" pin="23" pinfunction="GND_23" pintype="passive"/>
+      <node ref="A90" pin="28" pinfunction="GND_28" pintype="passive"/>
+      <node ref="A90" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="A90" pin="33" pinfunction="AGND_33" pintype="passive"/>
+      <node ref="A90" pin="38" pinfunction="GND_38" pintype="power_out"/>
+      <node ref="A90" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="C31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C35" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C36" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C37" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C38" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J90" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J91" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J92" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP92" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP96" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U31" pin="4" pinfunction="V-_4" pintype="power_in"/>
+    </net>
+    <net code="13" name="/GP2_REF" class="Default">
+      <node ref="A90" pin="4" pinfunction="GP2_4" pintype="output"/>
+      <node ref="R90" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/PICO_3V3" class="Default">
+      <node ref="A90" pin="36" pinfunction="3V3_OUT_36" pintype="power_out"/>
+      <node ref="R91" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP90" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/RX1" class="Default">
+      <node ref="A90" pin="12" pinfunction="GP9_12" pintype="input"/>
+      <node ref="J91" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/SYNC_OUT" class="Default">
+      <node ref="J90" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R90" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="17" name="/TX1" class="Default">
+      <node ref="A90" pin="11" pinfunction="GP8_11" pintype="output"/>
+      <node ref="J91" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="unconnected-(A90-3V3_EN-Pad37)" class="Default">
+      <node ref="A90" pin="37" pinfunction="3V3_EN_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(A90-ADC_VREF-Pad35)" class="Default">
+      <node ref="A90" pin="35" pinfunction="ADC_VREF_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(A90-GP0-Pad1)" class="Default">
+      <node ref="A90" pin="1" pinfunction="GP0_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(A90-GP1-Pad2)" class="Default">
+      <node ref="A90" pin="2" pinfunction="GP1_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(A90-GP3-Pad5)" class="Default">
+      <node ref="A90" pin="5" pinfunction="GP3_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(A90-GP4-Pad6)" class="Default">
+      <node ref="A90" pin="6" pinfunction="GP4_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(A90-GP5-Pad7)" class="Default">
+      <node ref="A90" pin="7" pinfunction="GP5_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(A90-GP6-Pad9)" class="Default">
+      <node ref="A90" pin="9" pinfunction="GP6_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(A90-GP7-Pad10)" class="Default">
+      <node ref="A90" pin="10" pinfunction="GP7_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(A90-GP10-Pad14)" class="Default">
+      <node ref="A90" pin="14" pinfunction="GP10_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(A90-GP11-Pad15)" class="Default">
+      <node ref="A90" pin="15" pinfunction="GP11_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(A90-GP12-Pad16)" class="Default">
+      <node ref="A90" pin="16" pinfunction="GP12_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(A90-GP13-Pad17)" class="Default">
+      <node ref="A90" pin="17" pinfunction="GP13_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(A90-GP14-Pad19)" class="Default">
+      <node ref="A90" pin="19" pinfunction="GP14_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(A90-GP15-Pad20)" class="Default">
+      <node ref="A90" pin="20" pinfunction="GP15_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(A90-GP16-Pad21)" class="Default">
+      <node ref="A90" pin="21" pinfunction="GP16_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(A90-GP17-Pad22)" class="Default">
+      <node ref="A90" pin="22" pinfunction="GP17_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(A90-GP18-Pad24)" class="Default">
+      <node ref="A90" pin="24" pinfunction="GP18_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(A90-GP19-Pad25)" class="Default">
+      <node ref="A90" pin="25" pinfunction="GP19_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(A90-GP20-Pad26)" class="Default">
+      <node ref="A90" pin="26" pinfunction="GP20_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(A90-GP21-Pad27)" class="Default">
+      <node ref="A90" pin="27" pinfunction="GP21_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(A90-GP22-Pad29)" class="Default">
+      <node ref="A90" pin="29" pinfunction="GP22_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(A90-GP27_ADC1-Pad32)" class="Default">
+      <node ref="A90" pin="32" pinfunction="GP27_ADC1_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(A90-GP28_ADC2-Pad34)" class="Default">
+      <node ref="A90" pin="34" pinfunction="GP28_ADC2_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(A90-RUN-Pad30)" class="Default">
+      <node ref="A90" pin="30" pinfunction="RUN_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(A90-VBUS-Pad40)" class="Default">
+      <node ref="A90" pin="40" pinfunction="VBUS_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(A90-VSYS-Pad39)" class="Default">
+      <node ref="A90" pin="39" pinfunction="VSYS_39" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

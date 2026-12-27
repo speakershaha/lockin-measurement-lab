@@ -1,0 +1,17 @@
+ref,value,footprint,spec
+U31,TLV9062IDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI D SOIC-8 dual RRIO
+R31,10k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R32,10k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R33,3.30k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R34,33.0k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R35,8.20k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R36,8.20k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K
+R37,100,Resistor_SMD:R_0805_2012Metric,1% 100ppm/K
+C31,4.7u,Capacitor_SMD:C_0805_2012Metric,X7R 16V 10%
+C32,1u,Capacitor_SMD:C_0805_2012Metric,X7R 25V 10% effective 0.7u min at bias
+C33,1n,Capacitor_SMD:C_0805_2012Metric,C0G 25V or higher 2%
+C34,10n,Capacitor_SMD:C_0805_2012Metric,C0G 25V or higher 2%
+C35,4.7n,Capacitor_SMD:C_0805_2012Metric,C0G 25V or higher 2%
+C36,2.2n,Capacitor_SMD:C_0805_2012Metric,C0G 25V or higher 5%
+C37,100n,Capacitor_SMD:C_0805_2012Metric,X7R 16V 10%
+C38,1u,Capacitor_SMD:C_0805_2012Metric,X7R 16V 10%

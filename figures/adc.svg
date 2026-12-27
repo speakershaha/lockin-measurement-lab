@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 562" width="1160" height="562" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Three zero projections, two different ADC traces</title><desc id="desc">The two near-threshold windows have identical codes. A third, overloaded signal has a different waveform but the same zero projection.</desc>
+<rect x="0" y="0" width="1160" height="562" rx="0" fill="#f8fbfc"/>
+<rect x="0" y="0" width="1160" height="6" rx="0" fill="#08776e"/>
+<text x="38" y="42" font-size="17" fill="#08776e" font-weight="700" text-anchor="start">01    /    SIMULATED INPUTS     +     RTL AND C</text>
+<text x="1122" y="42" font-size="17" fill="#486375" font-weight="700" text-anchor="end">LOCK-IN    /    L1</text>
+<text x="36" y="92" font-size="36" fill="#112b40" font-weight="700" text-anchor="start">Three zero projections, two different ADC traces</text>
+<path d="M38 117L1122 117" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="159" font-size="20" fill="#112b40" font-weight="700" text-anchor="start">12-bit ADC code</text>
+<path d="M276 151L302 151" stroke="#08776e" stroke-width="4"/>
+<text x="311" y="158" font-size="18" fill="#08776e" font-weight="700" text-anchor="start">Frames 0 + 1</text>
+<path d="M464 151L490 151" stroke="#bb491c" stroke-width="4"/>
+<text x="499" y="158" font-size="18" fill="#bb491c" font-weight="700" text-anchor="start">Frame 2</text>
+<path d="M101 440.0L661 440.0" stroke="#ccdae0" stroke-width="1"/>
+<text x="88" y="446.0" font-size="17" fill="#486375" font-weight="400" text-anchor="end">1000</text>
+<path d="M101 384.0L661 384.0" stroke="#ccdae0" stroke-width="1"/>
+<text x="88" y="390.0" font-size="17" fill="#486375" font-weight="400" text-anchor="end">1500</text>
+<path d="M101 328.0L661 328.0" stroke="#ccdae0" stroke-width="1"/>
+<text x="88" y="334.0" font-size="17" fill="#486375" font-weight="400" text-anchor="end">2000</text>
+<path d="M101 272.0L661 272.0" stroke="#ccdae0" stroke-width="1"/>
+<text x="88" y="278.0" font-size="17" fill="#486375" font-weight="400" text-anchor="end">2500</text>
+<path d="M101 216.0L661 216.0" stroke="#ccdae0" stroke-width="1"/>
+<text x="88" y="222.0" font-size="17" fill="#486375" font-weight="400" text-anchor="end">3000</text>
+<text x="104" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">0</text>
+<text x="215" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">3</text>
+<text x="326" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">6</text>
+<text x="437" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">9</text>
+<text x="548" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">12</text>
+<text x="659" y="470" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">15</text>
+<text x="377" y="492" font-size="17" fill="#486375" font-weight="400" text-anchor="middle">Slot within one 4 kHz cycle</text>
+<path d="M104 384.672L141 350.512" stroke="#08776e" stroke-width="3"/>
+<path d="M141 350.512L178 312.096" stroke="#08776e" stroke-width="3"/>
+<path d="M178 312.096L215 275.248" stroke="#08776e" stroke-width="3"/>
+<path d="M215 275.248L252 245.68" stroke="#08776e" stroke-width="3"/>
+<path d="M252 245.68L289 227.76" stroke="#08776e" stroke-width="3"/>
+<path d="M289 227.76L326 224.4" stroke="#08776e" stroke-width="3"/>
+<path d="M326 224.4L363 235.936" stroke="#08776e" stroke-width="3"/>
+<path d="M363 235.936L400 260.688" stroke="#08776e" stroke-width="3"/>
+<path d="M400 260.688L437 294.96" stroke="#08776e" stroke-width="3"/>
+<path d="M437 294.96L474 333.376" stroke="#08776e" stroke-width="3"/>
+<path d="M474 333.376L511 370.112" stroke="#08776e" stroke-width="3"/>
+<path d="M511 370.112L548 399.792" stroke="#08776e" stroke-width="3"/>
+<path d="M548 399.792L585 417.6" stroke="#08776e" stroke-width="3"/>
+<path d="M585 417.6L622 421.072" stroke="#08776e" stroke-width="3"/>
+<path d="M622 421.072L659 409.424" stroke="#08776e" stroke-width="3"/>
+<circle cx="104" cy="384.672" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="141" cy="350.512" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="178" cy="312.096" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="215" cy="275.248" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="252" cy="245.68" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="289" cy="227.76" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="326" cy="224.4" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="363" cy="235.936" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="400" cy="260.688" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="437" cy="294.96" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="474" cy="333.376" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="511" cy="370.112" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="548" cy="399.792" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="585" cy="417.6" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="622" cy="421.072" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<circle cx="659" cy="409.424" r="4.5" fill="#08776e" stroke="white" stroke-width="1.4"/>
+<path d="M104 239.296L141 274.912" stroke="#bb491c" stroke-width="3"/>
+<path d="M141 274.912L178 316.016" stroke="#bb491c" stroke-width="3"/>
+<path d="M178 316.016L215 358.352" stroke="#bb491c" stroke-width="3"/>
+<path d="M215 358.352L252 397.104" stroke="#bb491c" stroke-width="3"/>
+<path d="M252 397.104L289 425.216" stroke="#bb491c" stroke-width="3"/>
+<path d="M289 425.216L326 437.2" stroke="#bb491c" stroke-width="3"/>
+<path d="M326 437.2L363 430.48" stroke="#bb491c" stroke-width="3"/>
+<path d="M363 430.48L400 406.176" stroke="#bb491c" stroke-width="3"/>
+<path d="M400 406.176L437 370.448" stroke="#bb491c" stroke-width="3"/>
+<path d="M437 370.448L474 329.344" stroke="#bb491c" stroke-width="3"/>
+<path d="M474 329.344L511 287.008" stroke="#bb491c" stroke-width="3"/>
+<path d="M511 287.008L548 248.368" stroke="#bb491c" stroke-width="3"/>
+<path d="M548 248.368L585 220.144" stroke="#bb491c" stroke-width="3"/>
+<path d="M585 220.144L622 208.16" stroke="#bb491c" stroke-width="3"/>
+<path d="M622 208.16L659 214.992" stroke="#bb491c" stroke-width="3"/>
+<circle cx="104" cy="239.296" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="141" cy="274.912" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="178" cy="316.016" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="215" cy="358.352" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="252" cy="397.104" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="289" cy="425.216" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="326" cy="437.2" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="363" cy="430.48" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="400" cy="406.176" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="437" cy="370.448" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="474" cy="329.344" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="511" cy="287.008" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="548" cy="248.368" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="585" cy="220.144" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="622" cy="208.16" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<circle cx="659" cy="214.992" r="4.5" fill="#bb491c" stroke="white" stroke-width="1.4"/>
+<path d="M699 145L699 482" stroke="#ccdae0" stroke-width="1"/>
+<text x="733" y="163" font-size="21" fill="#112b40" font-weight="700" text-anchor="start">First-stage headroom</text>
+<text x="733" y="216" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Frame 0</text>
+<text x="1117" y="216" font-size="25" fill="#08776e" font-weight="700" text-anchor="end">+0.07567 µV</text>
+<path d="M733 234L1117 234" stroke="#ccdae0" stroke-width="1"/>
+<text x="733" y="278" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Frame 1</text>
+<text x="1117" y="278" font-size="25" fill="#bb491c" font-weight="700" text-anchor="end">-0.07567 µV</text>
+<path d="M733 296L1117 296" stroke="#ccdae0" stroke-width="1"/>
+<text x="733" y="340" font-size="18" fill="#486375" font-weight="400" text-anchor="start">Frame 2</text>
+<text x="1117" y="340" font-size="25" fill="#bb491c" font-weight="700" text-anchor="end">-548.08 mV</text>
+<path d="M733 358L1117 358" stroke="#ccdae0" stroke-width="1"/>
+<text x="733" y="401" font-size="26" fill="#112b40" font-weight="700" text-anchor="start">I = Q = 0   at 1 kHz</text>
+<text x="733" y="436" font-size="19" fill="#17394d" font-weight="400" text-anchor="start">No phase in any of the frames.</text>
+<text x="733" y="466" font-size="18" fill="#17394d" font-weight="400" text-anchor="start">Only frame 2 trips the raw-sample veto.</text>
+<path d="M38 504L1122 504" stroke="#ccdae0" stroke-width="1"/>
+<text x="38" y="540" font-size="18" fill="#486375" font-weight="400" text-anchor="start">64 kS/s   /   16 samples repeated 64 times   /   Negative margin means model overload. All three analog states stay UNKNOWN.</text>
+</svg>

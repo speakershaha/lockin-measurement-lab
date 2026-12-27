@@ -260,5 +260,22 @@ def experiment():
     print('PASS  | Offline RTL + file bridge. Open demo.html in the output directory.')
 
 if __name__=='__main__':
-    setup()
-    experiment()
+    if sys.argv[1:2] == ['--review']:
+        if len(sys.argv) != 3:
+            sys.exit('Use python run.py --review NEW_DIRECTORY')
+        from review import review
+        review(Path(sys.argv[2]).resolve())
+    else:
+        extended = sys.argv[1:2] == ['--extended']
+        if len(sys.argv) > 1 and sys.argv[1].startswith('--') and not extended:
+            sys.exit('Use python run.py [--review | --extended] NEW_DIRECTORY')
+        if extended:
+            sys.argv.pop(1)
+        setup()
+        experiment()
+        if extended:
+            from bridge import synthetic_batch
+            from review import review
+            synthetic_batch(execute, MODES)
+            review(Path.cwd()/'board-control')
+            print('EXTENDED PASS | synthetic slot bridge and independent checks')

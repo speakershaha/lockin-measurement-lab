@@ -1,0 +1,30 @@
+4k pair: 204.841375685917 mVpk -152.103901896 deg, linear, A margin 0.000075667 mV, sampled flags 0
+     8b1572d5565ffa762e1c8ebf275438eaf9dac37b2afa178d2e1f65dc352b1ce2 {'veto_reasons': (), 'analog_state': 'UNKNOWN'}
+4k pair: 204.841395685917 mVpk -152.103901896 deg, A, A margin -0.000075667 mV, sampled flags 0
+     8b1572d5565ffa762e1c8ebf275438eaf9dac37b2afa178d2e1f65dc352b1ce2 {'veto_reasons': (), 'analog_state': 'UNKNOWN'}
+byte-identical L1; one 16-sample period x64: [1494, 1799, 2142, 2471, 2735, 2895, 2925, 2822, 2601, 2295, 1952, 1624, 1359, 1200, 1169, 1273]
+4k 280 mVpk 83 ohm nominal A -548.081953 mV 384 internal sampled {'lo': 1025, 'hi': 3070, 'I': 0, 'Q': 0, 'fit': 'WEAK', 'flags': 0, 'rails': 0, 'margin': 0, 'nonfit': 1, 'wave': 1, 'grid': 1, 'stack': 1} {'veto_reasons': ('NOT_SINGLE_TONE',), 'analog_state': 'UNKNOWN'}
+length/rail/gap/flag/encoding regressions OK
+old 459 L1 digests / truth / status hash: 9ae17415a93ee0c79d07a05e629f87cdc7305aab1176734342b93f5ae4f1b0d0
+counts as missed/false_reject. denominators are over/linear windows, respectively
+group over/linear flags rails margin nonfit wave grid stack
+H1 99/198 99/0 99/0 0/48 99/0 5/0 0/48 0/48
+H1<=100 0/54 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+H2 75/87 75/0 75/0 75/0 0/87 12/0 12/0 12/0
+H3 120/312 120/0 120/0 120/0 0/312 21/0 9/78 21/0
+3375 45/63 45/0 45/0 45/0 0/63 6/0 0/0 6/0
+3906.25 30/78 30/0 30/0 30/0 0/78 3/0 0/78 3/0
+4312.5 27/81 27/0 27/0 27/0 0/81 3/0 0/0 3/0
+5187.5 18/90 18/0 18/0 18/0 0/90 9/0 9/0 9/0
+H4 27/63 27/0 27/0 0/0 27/0 0/0 0/0 0/0
+H4<=100 0/36 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+mix 1/1 1/0 1/0 1/0 0/1 0/1 0/1 0/1
+noise0.35 0/12 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+noise1.5 0/12 0/0 0/0 0/0 0/0 0/12 0/12 0/12
+H2+H3 195/399 195/0 195/0 195/0 0/399 33/0 21/78 33/0
+locked checks True dominates coherent-grid veto False guaranteed overload detection False
+deepest miss {'group': 'H2', 'Hz': 4000, 'mVpk': 205, 'deg': -71.3, 'ohm': 0, 'corner': 'high', 'noise': 0, 'seed': 0, 'block': 0, 'truth': 'A', 'margin_A_mV': -43.697773373, 'internal_sample_count': 128, 'lo': 1121, 'hi': 2987, 'I': 0, 'Q': 0, 'fit': 'WEAK', 'flags': 0, 'rails': 0, 'margin': 0, 'nonfit': 1, 'wave': 0, 'grid': 0, 'stack': 0}
+deepest miss {'group': 'H3', 'Hz': 4312.5, 'mVpk': 223, 'deg': -42.6, 'ohm': 50, 'corner': 'low', 'noise': 0, 'seed': 0, 'block': 0, 'truth': 'A', 'margin_A_mV': -70.558222669, 'internal_sample_count': 188, 'lo': 1265, 'hi': 2817, 'I': 766224, 'Q': -1536832, 'fit': 'WEAK', 'flags': 0, 'rails': 0, 'margin': 0, 'nonfit': 1, 'wave': 0, 'grid': 1, 'stack': 0}
+mixed {'group': 'mix', 'Hz': 1000, 'mVpk': 50, 'deg': 0, 'ohm': 50, 'corner': 'nom', 'noise': 0, 'seed': 0, 'block': 30, 'truth': 'linear', 'margin_A_mV': 841.368481407, 'internal_sample_count': 0, 'lo': 1321, 'hi': 2642, 'I': -126231299584, 'Q': 98964110592, 'fit': 'RESIDUAL', 'flags': 0, 'rails': 0, 'margin': 0, 'nonfit': 1, 'wave': 1, 'grid': 1, 'stack': 1}
+mixed {'group': 'mix', 'Hz': 1000, 'mVpk': 50, 'deg': 0, 'ohm': 50, 'corner': 'nom', 'noise': 0, 'seed': 0, 'block': 240, 'truth': 'A', 'margin_A_mV': -747.648962234, 'internal_sample_count': 304, 'lo': 758, 'hi': 3260, 'I': -87091573504, 'Q': 68257783808, 'fit': 'RESIDUAL', 'flags': 0, 'rails': 0, 'margin': 0, 'nonfit': 1, 'wave': 1, 'grid': 1, 'stack': 1}
+result digest 0b747c202e2aa0473f3dc96379d0b6f4d8e658c6d7d89af0f0f1d99c344f6eb5 1007

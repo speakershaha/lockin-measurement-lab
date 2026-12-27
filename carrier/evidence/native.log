@@ -1,0 +1,24 @@
+R91/R92 fitted, supply and ADC reachability [(1, 1, True, True), (1, 0, True, False), (0, 1, False, True), (0, 0, False, False)]
+version 0 stderr bytes 210
+erc 0 stderr bytes 210
+drc 0 stderr bytes 210
+reopen 0 stderr bytes 210
+xml 0 stderr bytes 210
+ERC + refilled DRC + reopened DRC + parity clean, XML 71 connected + 27 intentional NC pins
+gerbers 0 stderr bytes 210
+drill 0 stderr bytes 210
+Layout match: 102 pads, 88 traces, 7 vias
+B.Cu GND filled contours 1 polygon area (mm²) 4597.231
+NPTH 4 XY and diameters confirmed
+PTH 61 XY and diameters confirmed
+B.Cu X2 traces 33 fill edges 2296
+Copper,L2,Bot flashes 61
+Soldermask,Bot flashes 58
+Profile flashes 0
+F.Cu X2 traces 55 fill edges 0
+Copper,L1,Top flashes 105
+Soldermask,Top flashes 102
+Paste,Top flashes 44
+Legend,Top flashes 0
+Job layer roles and stack match. Six X2 polarities and dark NP profile confirmed. Profile centreline 90 x 58 mm
+Engineering diagnostics only. Fabrication blocked.

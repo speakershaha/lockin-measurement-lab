@@ -1,0 +1,700 @@
+{
+  "resources": {
+    "ICESTORM_DSP": {
+      "available": 8,
+      "used": 0
+    },
+    "ICESTORM_HFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_LC": {
+      "available": 5280,
+      "used": 1347
+    },
+    "ICESTORM_LFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_PLL": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_RAM": {
+      "available": 30,
+      "used": 0
+    },
+    "ICESTORM_SPRAM": {
+      "available": 4,
+      "used": 0
+    },
+    "IO_I3C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_GB": {
+      "available": 8,
+      "used": 6
+    },
+    "SB_I2C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_IO": {
+      "available": 39,
+      "used": 10
+    },
+    "SB_LEDDA_IP": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_RGBA_DRV": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_SPI": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_WARMBOOT": {
+      "available": 1,
+      "used": 0
+    }
+  },
+  "packing": {
+    "LUT4 only": 926,
+    "LUT4 and DFF": 294,
+    "DFF only": 123,
+    "CARRY only": 1
+  },
+  "ff": 417,
+  "covered_ff": 417,
+  "endpoints": 1827,
+  "covered": 1827,
+  "product_data_pins": 95,
+  "clock_label": 829,
+  "async_label": 998,
+  "detailed_records": 603,
+  "product_operands": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "bit_sites": {
+    "weight": [
+      "X5/Y5/lc6",
+      "X5/Y5/lc5",
+      "X5/Y8/lc6",
+      "X5/Y6/lc4",
+      "X5/Y5/lc3",
+      "X5/Y9/lc7",
+      "X5/Y9/lc6",
+      "X4/Y6/lc3",
+      "X4/Y6/lc2",
+      "X5/Y5/lc4",
+      "X2/Y9/lc4",
+      "X5/Y8/lc3",
+      "X2/Y9/lc2",
+      "X2/Y9/lc3",
+      "X3/Y6/lc2",
+      "X3/Y6/lc3"
+    ],
+    "sample": [
+      "X9/Y2/lc4",
+      "X9/Y4/lc7",
+      "X8/Y4/lc0",
+      "X8/Y9/lc7",
+      "X8/Y9/lc3",
+      "X8/Y8/lc2",
+      "X8/Y7/lc6",
+      "X8/Y8/lc4",
+      "X8/Y10/lc1",
+      "X8/Y10/lc5",
+      "X4/Y10/lc5",
+      "X3/Y9/lc6",
+      "X3/Y10/lc7",
+      "X3/Y10/lc4",
+      "X3/Y10/lc0",
+      "X3/Y9/lc0"
+    ],
+    "product": [
+      "X10/Y4/lc6",
+      "X10/Y4/lc2",
+      "X10/Y4/lc1",
+      "X7/Y6/lc0",
+      "X7/Y6/lc1",
+      "X7/Y6/lc2",
+      "X7/Y6/lc3",
+      "X7/Y6/lc4",
+      "X7/Y6/lc5",
+      "X7/Y6/lc6",
+      "X7/Y6/lc7",
+      "X7/Y7/lc0",
+      "X7/Y7/lc1",
+      "X7/Y7/lc2",
+      "X7/Y7/lc3",
+      "X7/Y7/lc4",
+      "X7/Y7/lc5",
+      "X7/Y7/lc6",
+      "X7/Y7/lc7",
+      "X7/Y8/lc0",
+      "X7/Y8/lc1",
+      "X7/Y8/lc2",
+      "X7/Y8/lc3",
+      "X7/Y8/lc4",
+      "X7/Y8/lc5",
+      "X7/Y8/lc6",
+      "X7/Y8/lc7",
+      "X7/Y9/lc0",
+      "X7/Y9/lc1",
+      "X7/Y9/lc2",
+      "X7/Y9/lc3",
+      "X7/Y9/lc4"
+    ]
+  },
+  "start": "weight[9]",
+  "end": "product[31]",
+  "start_cell": "core.weight_SB_DFFESR_Q_D_SB_LUT4_O_8_LC",
+  "end_cell": "core.product_SB_DFFSR_Q_29_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_26_LC",
+  "target_mhz": 12,
+  "reported_mhz": 25.83245086669922,
+  "setup": [
+    [
+      "clk-to-q",
+      1.3899999856948853,
+      "X5/Y5/lc4",
+      "O",
+      "X5/Y5/lc4",
+      "O"
+    ],
+    [
+      "routing",
+      2.9519999027252197,
+      "X5/Y5/lc4",
+      "O",
+      "X9/Y6/lc4",
+      "I0"
+    ],
+    [
+      "logic",
+      1.284000039100647,
+      "X9/Y6/lc4",
+      "I0",
+      "X9/Y6/lc4",
+      "O"
+    ],
+    [
+      "routing",
+      3.5999999046325684,
+      "X9/Y6/lc4",
+      "O",
+      "X11/Y10/lc2",
+      "I0"
+    ],
+    [
+      "logic",
+      1.284000039100647,
+      "X11/Y10/lc2",
+      "I0",
+      "X11/Y10/lc2",
+      "O"
+    ],
+    [
+      "routing",
+      1.7610000371932983,
+      "X11/Y10/lc2",
+      "O",
+      "X12/Y10/lc2",
+      "I3"
+    ],
+    [
+      "logic",
+      0.8740000128746033,
+      "X12/Y10/lc2",
+      "I3",
+      "X12/Y10/lc2",
+      "O"
+    ],
+    [
+      "routing",
+      2.9519999027252197,
+      "X12/Y10/lc2",
+      "O",
+      "X9/Y9/lc5",
+      "I1"
+    ],
+    [
+      "logic",
+      1.2309999465942383,
+      "X9/Y9/lc5",
+      "I1",
+      "X9/Y9/lc5",
+      "O"
+    ],
+    [
+      "routing",
+      2.9519999027252197,
+      "X9/Y9/lc5",
+      "O",
+      "X11/Y10/lc3",
+      "I3"
+    ],
+    [
+      "logic",
+      0.8740000128746033,
+      "X11/Y10/lc3",
+      "I3",
+      "X11/Y10/lc3",
+      "O"
+    ],
+    [
+      "routing",
+      2.9519999027252197,
+      "X11/Y10/lc3",
+      "O",
+      "X8/Y9/lc2",
+      "I0"
+    ],
+    [
+      "logic",
+      1.284000039100647,
+      "X8/Y9/lc2",
+      "I0",
+      "X8/Y9/lc2",
+      "O"
+    ],
+    [
+      "routing",
+      1.7610000371932983,
+      "X8/Y9/lc2",
+      "O",
+      "X8/Y9/lc1",
+      "I3"
+    ],
+    [
+      "logic",
+      0.8740000128746033,
+      "X8/Y9/lc1",
+      "I3",
+      "X8/Y9/lc1",
+      "O"
+    ],
+    [
+      "routing",
+      2.4089999198913574,
+      "X8/Y9/lc1",
+      "O",
+      "X7/Y7/lc1",
+      "I1"
+    ],
+    [
+      "logic",
+      0.675000011920929,
+      "X7/Y7/lc1",
+      "I1",
+      "X7/Y7/lc1",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc1",
+      "COUT",
+      "X7/Y7/lc2",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc2",
+      "CIN",
+      "X7/Y7/lc2",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc2",
+      "COUT",
+      "X7/Y7/lc3",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc3",
+      "CIN",
+      "X7/Y7/lc3",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc3",
+      "COUT",
+      "X7/Y7/lc4",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc4",
+      "CIN",
+      "X7/Y7/lc4",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc4",
+      "COUT",
+      "X7/Y7/lc5",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc5",
+      "CIN",
+      "X7/Y7/lc5",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc5",
+      "COUT",
+      "X7/Y7/lc6",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc6",
+      "CIN",
+      "X7/Y7/lc6",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y7/lc6",
+      "COUT",
+      "X7/Y7/lc7",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y7/lc7",
+      "CIN",
+      "X7/Y7/lc7",
+      "COUT"
+    ],
+    [
+      "routing",
+      0.5559999942779541,
+      "X7/Y7/lc7",
+      "COUT",
+      "X7/Y8/lc0",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc0",
+      "CIN",
+      "X7/Y8/lc0",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc0",
+      "COUT",
+      "X7/Y8/lc1",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc1",
+      "CIN",
+      "X7/Y8/lc1",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc1",
+      "COUT",
+      "X7/Y8/lc2",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc2",
+      "CIN",
+      "X7/Y8/lc2",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc2",
+      "COUT",
+      "X7/Y8/lc3",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc3",
+      "CIN",
+      "X7/Y8/lc3",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc3",
+      "COUT",
+      "X7/Y8/lc4",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc4",
+      "CIN",
+      "X7/Y8/lc4",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc4",
+      "COUT",
+      "X7/Y8/lc5",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc5",
+      "CIN",
+      "X7/Y8/lc5",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc5",
+      "COUT",
+      "X7/Y8/lc6",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc6",
+      "CIN",
+      "X7/Y8/lc6",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y8/lc6",
+      "COUT",
+      "X7/Y8/lc7",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y8/lc7",
+      "CIN",
+      "X7/Y8/lc7",
+      "COUT"
+    ],
+    [
+      "routing",
+      0.5559999942779541,
+      "X7/Y8/lc7",
+      "COUT",
+      "X7/Y9/lc0",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y9/lc0",
+      "CIN",
+      "X7/Y9/lc0",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y9/lc0",
+      "COUT",
+      "X7/Y9/lc1",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y9/lc1",
+      "CIN",
+      "X7/Y9/lc1",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y9/lc1",
+      "COUT",
+      "X7/Y9/lc2",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y9/lc2",
+      "CIN",
+      "X7/Y9/lc2",
+      "COUT"
+    ],
+    [
+      "routing",
+      0,
+      "X7/Y9/lc2",
+      "COUT",
+      "X7/Y9/lc3",
+      "CIN"
+    ],
+    [
+      "logic",
+      0.27799999713897705,
+      "X7/Y9/lc3",
+      "CIN",
+      "X7/Y9/lc3",
+      "COUT"
+    ],
+    [
+      "routing",
+      0.6620000004768372,
+      "X7/Y9/lc3",
+      "COUT",
+      "X7/Y9/lc4",
+      "I3"
+    ],
+    [
+      "setup",
+      0.8240000009536743,
+      "X7/Y9/lc4",
+      "I3",
+      "X7/Y9/lc4",
+      "I3"
+    ]
+  ],
+  "log": [
+    "Info: Checksum: 0xa4f16e27",
+    "Info: \t         ICESTORM_LC:    1347/   5280    25%",
+    "Info: \t        ICESTORM_DSP:       0/      8     0%",
+    "Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 26.32 MHz (PASS at 12.00 MHz)",
+    "Info: Checksum: 0xcaf899b8",
+    "Info: Routing complete.",
+    "Info: Checksum: 0x49b7a31d",
+    "Info: 15.60 ns logic, 23.11 ns routing",
+    "Info: 2.11 ns logic, 6.47 ns routing",
+    "Info: 7.42 ns logic, 14.71 ns routing",
+    "Info: 5.63 ns logic, 10.00 ns routing",
+    "Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 25.83 MHz (PASS at 12.00 MHz)",
+    "Info: Program finished normally."
+  ],
+  "name": "original",
+  "bare": [
+    1122,
+    303,
+    128,
+    0
+  ],
+  "args": [
+    "--up5k",
+    "--package",
+    "sg48",
+    "--freq",
+    "12",
+    "--seed",
+    "1",
+    "--threads",
+    "1",
+    "--placer",
+    "heap",
+    "--router",
+    "router1",
+    "--pcf",
+    "probe.pcf",
+    "--json",
+    "probe.json",
+    "--asc",
+    "probe.asc",
+    "--write",
+    "routed.json",
+    "--report",
+    "report.json",
+    "--detailed-timing-report"
+  ],
+  "inputs": {
+    "probe.v": "65aa9a1993f66d5442569a6606c8da0330f2fe1d822059a25e655e6eb108f3b4",
+    "probe.pcf": "929a088fb46e375ba2f3217a9b041ec09709e501bc26210db832ab8620557be3",
+    "tb.sv": "d0cd40ecf4f053911efa52a08d3ab72c05bcad3a662c817a2efbb93adeb55815",
+    "map.ys": "67c85011662a3bcdce565de348dddf4b3e6df5318deb5c060b02d2d14c824650",
+    "rtl": "df4a2535a1acc34a6d22e93a38ff4f05bdf54b9f1e6a45d76da21803624a1369",
+    "monitor.sv": "adead0e02789af2505757369dc6989b0ab7a1a90cbb64aed406f0ddc109c878a"
+  },
+  "simulation": [
+    "window 0 00000000003ffffff8001000",
+    "window 1 003bbe34e8bff6341d043039",
+    "window 2 000000000000000000000800",
+    "edges 58684 accepts 3072 nonzero_product_cycles 18458"
+  ],
+  "fault": "product at edge 326 LUT=ffff8001 observed=ffff8000 RTL=ffff8001 DSP=ffff8001",
+  "dsp_reference": 593,
+  "gate_dsp_sha256": "59a463d364933cbd688b4512a4e320e3bd21189ad2be596f48a13cd7a2575dc5",
+  "gate_lut_sha256": "986864888653d49f4111a21771c86a0b24961ccffc2167f8917dcf3a3739139b",
+  "asc_sha256": "49d5d5fe6287b5427a9cdf520bb9623c73ea278605f6ee125360e584aa650479",
+  "stress": "original 60 MHz separate reroute, exit 1, identical ASC to 12 MHz: True | ERROR: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 25.83 MHz (FAIL at 60.00 MHz)"
+}

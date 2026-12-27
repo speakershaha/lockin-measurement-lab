@@ -69,4 +69,24 @@ The longest reported same-clock paths take 28.246 ns and 26.313 ns. Both layouts
 
 The RTL, host programs, coefficients, synthetic samples, tests and generated demo are project artifacts developed with AI assistance. No third-party CPU, analog device model, cell library, recorded waveform, simulator or compiler is bundled. The byte-port naming describes the interface only. No tapeout or vendor endorsement is implied. No open-source license has been granted.
 
-`python integrity.py` verifies top-level Python files and files in `src/`, `formal/`, `pnr/` and `pnr/evidence/` against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git attributes request LF even on Windows. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. The main experiment uses no historical captures or external project paths as inputs.
+`python integrity.py` checks the root Python and Markdown files, demo, Git attributes and ignore rules, RTL sources, formal properties, both placement studies, overload experiment, carrier and figures against [SOURCES.sha256](SOURCES.sha256). Text uses canonical LF, gzip uses exact bytes. Git requests LF except for the three byte-preserved overload records (READY, SHA256SUMS and results.txt). The nested verifier checks exact bytes. After intentionally editing and reviewing sources, `python integrity.py --refresh` rebuilds the manifest. Hashes check accidental changes only. The demo timestamp varies by run. The main experiment uses no historical captures or external project paths as inputs.
+
+## Model to slot bridge
+
+[bridge.py](bridge.py) maps VDD and node 0 to the board rails. It compares the model's passive elements with the BOM and pin table, then deliberately reroutes R37 and multiplies C36 by ten. Both edits must fail. This checks connectivity and nominal values only. The model assumes ideal stages with clipping and a steady-state RC response. No SPICE simulator, op-amp macro-model, dynamic ADC input model or calibration was used.
+
+The standalone [lock record](overload/LOCK.md) and [results](overload/results.txt) predate the digital bridge. The intended synthetic reference is a band-limited tone near 1 kHz, 50 Ω source, no DC and at most 100 mV peak open circuit. Out-of-envelope signals are software counterexamples only. At 64 kS/s the bridge converts each 12-bit code to (code − 2048) × 16. The waveform veto is diagnostic only. Internal simulated peaks beyond 0.1 to 3.2 V label a model overload. A clear clip bit cannot certify analog headroom.
+
+| H2 + H3 test | Misses / 195 overloaded | False alarms / 399 linear |
+|---|---:|---:|
+| ADC headroom | 195 | 0 |
+| Lag check plus headroom | 33 | 0 |
+| Coherent-bin check plus headroom | 21 | 78 |
+
+The 78 false alarms are at 3906.25 Hz. The lag check misses more overloads. With 1.5 LSB noise it also rejects 12 of 12 linear examples in a separate stress set. No detector dominates. The 1,007 windows include 459 previously known examples. These are deterministic model cases, not independent field statistics.
+
+Frames 0 and 1 straddle a modeled 4 kHz limit by ±10 nV at the source. Frame 2 uses 280 mV peak and 83 Ω. The first stage exceeds the modeled limit at 384 of 1,024 sampling instants. Frame 3 is a 50 mV peak 1 kHz reference. Frames 4 and 5 alter its flags. Frames 6–15 sweep input phase from 15° through 150°. The new batch must match the integer reference, captured MMIO, source record and each host output. The wrong batch proof must fail. No analog truth enters the transaction stream.
+
+## Reproducing the illustrations
+
+Run `python -ISB figures.py` to compare the seven SVGs. `--write` regenerates them for development. The extended run compares both the [fault rows](figures/failure.csv) and [bridge rows](figures/bridge.csv) with fresh output. The upstream legacy value follows from byte equality with the erased-gap case. The timing plot uses the two saved route studies. [placement.py](placement.py) reconstructs tile counts from a fresh shared-ROM LUT build and checks every setup entry, port and tile against the compact report. The map joins endpoints, without attempting wire reconstruction. The board drawing reads editable, unfilled KiCad layers and simplifies pad shapes. The power diagram summarizes net roles and the recorded negative tests. The data-flow drawing explains the software boundary.

@@ -1,6 +1,6 @@
 # Lock-in measurement lab
 
-[中文说明](README.zh-CN.md) · [Offline demo in Chinese](demo.html) · [Experiment and sources](VALIDATION.md)
+[中文说明](README.zh-CN.md) · [Offline demo in Chinese](demo.html) · [Experiment and sources](VALIDATION.md) · [Project site](https://speakershaha.github.io/lockin/) · [Video](https://speakershaha.github.io/assets/lockin/demo.mp4)
 
 **A missing sample can turn a blank readout into a convincing 0°.** Two windows have the same projection, I = 16,776,704 and Q = 0. Only one is complete. Clear a single gap bit during transfer and a receiver that checks numeric plausibility alone displays zero for both.
 
@@ -14,6 +14,10 @@ This experiment runs a fixed-point lock-in core and a memory-mapped peripheral i
 
 The last two cases produce **identical receiver bytes**. The point at which the error occurs changes what the source can attest to.
 
+![Synthetic samples, RTL, transaction capture and checked host output](figures/chain.svg)
+
+> **Software experiment and design review only.** The FPGA fixture and Pico H carrier are separate studies. There is no integrated hardware system. Do not fabricate, assemble or power the design.
+
 ## Quick start
 
 Use Python 3.10+ with its standard library. Put GCC with C11 atomics, Icarus Verilog (`iverilog`) and `vvp` on PATH. Run from the repository root with a fresh output directory outside the checkout.
@@ -26,7 +30,26 @@ Look for `PASS` and open `../new run/demo.html` locally. The [saved page](demo.h
 
 **Trust boundary.** The receiver needs the expected batch identity and digest through a trusted channel. The demo models that channel with local files. The digest is unsigned. Replaying a trusted bundle, exchanging identical payloads and failing to flag analog overload can all escape detection. An error suppresses all 16 frames, including the good ones.
 
+## From a circuit model to the host
+
+Use Python 3.12 with the tools above. The first command runs the original experiment, then sends 16 synthetic windows through the RTL and both host encodings. The second is an independent standard-library entry point. Use fresh destinations each time.
+
+~~~sh
+python -ISB -X utf8 run.py --extended ../extended
+python -ISB -X utf8 run.py --review ../review
+~~~
+
+Require **EXTENDED PASS** and exit status 0 for the first command. Inspect `analog.slots`, `analog.bus` and `analog.csv` against the [16 expected rows](figures/bridge.csv). Review alone recomputes 1,007 model windows, checks 15 passive values and 30 terminals, verifies the figures and reads the saved board and FPGA reports. It does not run RTL, KiCad or routing tools.
+
+![Two identical ADC windows and a third waveform with the same zero projection](figures/adc.svg)
+
+A 20 nV change in synthetic 4 kHz input peak changes the sign of first-stage headroom. Every byte of the first two ADC windows remains identical. The third window is heavily overloaded. A raw-sample check flags its distortion, yet all three yield zero I and Q at 1 kHz. Frame 3 gives an uncalibrated phase. Frames 4 and 5 are withheld for a gap and a clip flag. Indices start at zero. **Analog state stays unknown in every frame.**
+
+The [standalone model](overload/README.md) retains its original scope. The new bridge passes only samples and flags. Internal margins are scoring data. The 4 kHz stress case is outside the assumed operating envelope. See [model boundaries](VALIDATION.md#model-to-slot-bridge).
+
 ## Three checks to try
+
+![Correct gap, erased flag and unreported upstream substitution](figures/failure.svg)
 
 The final argument is the file bridge's exit status. All three transfers below completed successfully. The second command deliberately returns **2**.
 
@@ -64,6 +87,26 @@ Run `python -ISB pnr/audit.py` to check the saved UP5K SG48 reports and four neg
 
 The shared ROM reduced bare-core LUT4s from 338 to 286. With the same serial fixture, the two layouts used 593 and 534 packed logic cells. Both passed the 12 MHz check on modeled paths and failed at 60 MHz. **The timing report omits the combinational DSP path.** These results cannot establish a safe board clock.
 
+### What a traceable multiplier costs
+
+The [DSP-free comparison](pnr/soft/README.md) keeps device, fixture and seed fixed. The shared ROM uses 1,286 logic cells, an increase of 752. The reported multiplier path takes 38.567 ns including 23.140 ns of routing. Both LUT implementations fail at 60 MHz. The hard-DSP timing gap remains open.
+
+![Resource and timing trade-off](figures/timing.svg)
+![Tile occupancy and timing endpoints from the routed design](figures/placement.svg)
+
+The map uses actual placement. Orange links join timing endpoints. Same-tile steps overlap. After rebuilding, run `python -ISB placement.py NEW_DIR/exact` to compare occupancy across 1,286 cells and all 55 timing records.
+
+## Why check assembly separately?
+
+The [carrier checks](carrier/README.md) cover fill, reopening, netlists, holes and fault injection. The underside is mirrored and ground fill omitted. Marking R91 unpopulated can leave ERC clean. The independent assembly check rejects that variant. The power diagram shows connectivity only. No power consumption measurement or manufacturing bundle is included.
+
+![KiCad front and underside](figures/layout.svg)
+![Rail connectivity and two failing controls](figures/power.svg)
+
 ## Authorship and use
 
-AI assisted with the RTL, software, synthetic fixtures, test design, execution, review and documentation. The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted.
+AI assisted with the RTL, software, synthetic fixtures, test design, execution, review and documentation. The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted. AI also contributed to the extensions and their execution. Independent verification by the author is pending.
+
+## Related projects
+
+[robust-psd-bench](https://github.com/speakershaha/robust-psd-bench) + [robust-psd-c](https://github.com/speakershaha/robust-psd-c) · [ofdm-receiver-lab](https://github.com/speakershaha/ofdm-receiver-lab) · [streaming-dsp-rtl](https://github.com/speakershaha/streaming-dsp-rtl) · [silverbox-system-identification](https://github.com/speakershaha/silverbox-system-identification) · [digital-trace-analysis](https://github.com/speakershaha/digital-trace-analysis)

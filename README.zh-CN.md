@@ -1,8 +1,12 @@
 # 锁相测量实验
 
-[English](README.md) · [离线演示](demo.html) · [验证口径与来源](VALIDATION.md)
+[English](README.md) · [离线演示](demo.html) · [验证口径与来源](VALIDATION.md) · [项目主页](https://speakershaha.github.io/lockin/zh/) · [演示视频](https://speakershaha.github.io/assets/lockin/demo.mp4)
 
 **为什么一个看起来合理的 0° 可能是错的？** 窗 3 与窗 5 的投影相同，I = 16776704、Q = 0。窗 3 少一拍，窗 5 完整。只要传输中清掉窗 3 的一个缺口位，仅检查数值合理性的接收器就会把两个窗都显示成 0°。
+
+![合成输入、定点锁相、总线和接收校验](figures/chain.svg)
+
+> **仅软件实验与设计复核。** FPGA 测试壳、Pico H 载板和主机接收程序分属不同实验。没有集成实机。禁止据此制板、装配或通电。
 
 ## 快速复跑
 
@@ -14,7 +18,26 @@ python run.py "../new run"
 
 看到 PASS 后打开新目录的 `demo.html`。仓库中的同名文件来自一次完整运行，单独打开只看存档。输出目录另有原始握手、总线、C 出队、标量参考、受保护的 `guarded.csv` 和故意展示错误的 `UNPROTECTED.csv`。
 
+## 从模型一直复跑到主机
+
+扩展入口先跑上面的原实验，再把行为模型生成的 16 窗送进 RTL 和两种主机 C 编码。使用 Python 3.12，保留上述编译工具。第二条可单独运行，仅需标准库。每次使用未占用的新目录。
+
+~~~sh
+python -ISB -X utf8 run.py --extended ../extended
+python -ISB -X utf8 run.py --review ../review
+~~~
+
+第一条须看到 **EXTENDED PASS** 且退出 0。查看 `analog.slots`、`analog.bus` 和 `analog.csv`，与[预期表](figures/bridge.csv)逐行比对。第二条重算 1,007 窗，核 15 个无源件的数值和 30 个端点，并检查图、布局布线和载板存档。它不调用 RTL、原生 KiCad 或布局布线工具。
+
+![同一投影下的两种原始波形](figures/adc.svg)
+
+前两窗都是 4 kHz，输入峰值仅差 20 nV，一级连续余量一正一负。量化后全部 1,024 槽逐字节相同。第三窗明显越界，原码能提示非单音，三窗在 1 kHz 的投影却都是零。第 3 号窗可给出未校准相位，4、5 号窗分别因缺样和标志拒显。窗号从 0 开始。**所有窗的模拟状态都保持未知。**
+
+[前端独立试验](overload/README.md)保留原始范围和锁定记录。这里新增的桥只传样本、缺口和标志，内部余量只用于评分。4 kHz 是刻意超出应用假设的合成压力。未做 SPICE 或实测。详见[核查口径](VALIDATION.md#model-to-slot-bridge)。
+
 ## 同一读数，三种情况
+
+![保留标志、传输清除和源端补零的逐项对照](figures/failure.svg)
 
 | 窗 3 的数据来源 | 旧显示 | 受保护显示 |
 |---|---|---|
@@ -52,6 +75,26 @@ python -ISB -u formal/check.py "../new formal run"
 
 共享系数表让裸核 LUT4 从 338 降至 286。加入相同的十引脚串行测试壳后，布局布线用到的逻辑单元分别为 593 和 534。两版在已建模路径上都通过 12 MHz 检查，均未通过 60 MHz 压力测试。**工具没有覆盖组合 DSP 乘法路径**，据此无法确认整核最高频率或板上安全时钟。
 
+### 不用硬 DSP 的代价
+
+[无 DSP 对照](pnr/soft/README.md)在同一器件、测试壳与种子下重建。共享 ROM 用 1,286 个逻辑单元，多 752 个。工具现在能追到乘法器的 38.567 ns 路径，其中布线占 23.140 ns。两版仍未通过 60 MHz。该结果仅适用于新实现，无法补证旧 DSP 时序。
+
+![逻辑单元与路径代价](figures/timing.svg)
+![实际布局文件中每块的占用量和关键路径端点](figures/placement.svg)
+
+热图来自实际路由文件，橙线连接时序报告端点，同块步骤重合。按对照说明重建后执行 `python -ISB placement.py NEW_DIR/exact`，可对 1,286 个单元位置汇总和 55 条时序记录复核。
+
+## 载板为何还要检查装配
+
+[载板检查与原生复跑](carrier/README.md)覆盖填铜重开、网表、钻孔和故障注入。背面图按底视镜像，省略地铜。供电图只画供电关系。R91 缺装时 ERC 仍可能无报错，独立装配检查会拒绝该版本。没有功耗测量或制造包。
+
+![KiCad 双面布局](figures/layout.svg)
+![供电声明及错接与缺装对照](figures/power.svg)
+
 ## 来源与边界
 
-输入均为合成样本，未做实机、处理器固件、实时性或物理测量验证。硬件描述、软件、样本、测试执行、复核和文档均有 AI 辅助。工具独立提供，本项目未授予开源许可。
+输入均为合成样本，未做实机、处理器固件、实时性或物理测量验证。硬件描述、软件、样本、测试执行、复核和文档均有 AI 辅助。工具独立提供，本项目未授予开源许可。 AI 参与了新增实现与复跑，作者本人独立复验待完成。
+
+## 相关项目
+
+[robust-psd-bench](https://github.com/speakershaha/robust-psd-bench) + [robust-psd-c](https://github.com/speakershaha/robust-psd-c) · [ofdm-receiver-lab](https://github.com/speakershaha/ofdm-receiver-lab) · [streaming-dsp-rtl](https://github.com/speakershaha/streaming-dsp-rtl) · [silverbox-system-identification](https://github.com/speakershaha/silverbox-system-identification) · [digital-trace-analysis](https://github.com/speakershaha/digital-trace-analysis)

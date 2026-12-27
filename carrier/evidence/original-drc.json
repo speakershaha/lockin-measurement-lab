@@ -1,0 +1,1884 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T11:04:28",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP0-Pad1)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 1 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 52.54
+                    },
+                    "uuid": "45030a7c-e837-5150-b7dc-2149d2677258"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP1-Pad2)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 2 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 55.08
+                    },
+                    "uuid": "a3475071-2e48-5dc4-a36e-a4200396f040"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 3 [GND]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 57.62
+                    },
+                    "uuid": "2de3d4f1-63e7-50b8-ac32-449ea3cb56f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GP2_REF) 与原理图 (/GP2_REF) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 4 [GP2_REF]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 60.16
+                    },
+                    "uuid": "9cd73f38-0390-5c74-88aa-47ef7a079053"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP3-Pad5)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 5 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 62.7
+                    },
+                    "uuid": "781205de-0fb4-51a1-929c-ee2a975cb6d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP4-Pad6)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 6 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 65.24
+                    },
+                    "uuid": "66d12898-bd53-54ef-8940-dcdf78a4482b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP5-Pad7)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 7 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 67.78
+                    },
+                    "uuid": "459154c6-7050-5a35-b86b-68fedd1e76ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 8 [GND]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 70.32
+                    },
+                    "uuid": "480618c1-5b72-5b11-ab0b-1fbf5842325f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP6-Pad9)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 9 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 72.86
+                    },
+                    "uuid": "fc9e5f55-7f97-514d-a06b-cd3d7ecf9952"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP7-Pad10)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 10 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 75.4
+                    },
+                    "uuid": "3dc7cf78-df7a-5a9a-91bf-e02984c0e61d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (TX1) 与原理图 (/TX1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 11 [TX1]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 77.94
+                    },
+                    "uuid": "7977a8b2-a543-58e2-9154-9619e9ca9281"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RX1) 与原理图 (/RX1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 12 [RX1]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 80.48
+                    },
+                    "uuid": "bb2dddef-c11e-594b-90e8-3ea1aa572c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 13 [GND]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 83.02
+                    },
+                    "uuid": "359a5cc5-02b2-5653-a3d7-8f06e7d6638a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP10-Pad14)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 14 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 85.56
+                    },
+                    "uuid": "9bdc095e-70ea-5f6c-b30c-8e07ca88a44f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP11-Pad15)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 15 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 88.1
+                    },
+                    "uuid": "cd1ee8a0-7567-5a9d-9d88-9356fe8f5de6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP12-Pad16)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 16 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 90.64
+                    },
+                    "uuid": "5445c413-baa2-54c5-a3b5-c1643d1eacf8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP13-Pad17)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 17 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 93.18
+                    },
+                    "uuid": "d81db4e2-0148-5748-b84a-175f21280bf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 18 [GND]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 95.72
+                    },
+                    "uuid": "d7c3e42a-0bae-5dfd-8e06-6507311d2ce9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP14-Pad19)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 19 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 98.26
+                    },
+                    "uuid": "1364ff9f-3fbe-5429-93e3-88a9cba61106"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP15-Pad20)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 20 [<no net>]",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 100.8
+                    },
+                    "uuid": "cb55ce94-8ee2-57ad-b8c1-e33a4d1db4c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP16-Pad21)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 21 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 100.8
+                    },
+                    "uuid": "f7942f41-9303-5070-a1b5-70bc1a6b9f8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP17-Pad22)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 22 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 98.26
+                    },
+                    "uuid": "499e942f-5a8f-54a6-82d7-beb4caaf5878"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 23 [GND]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 95.72
+                    },
+                    "uuid": "76ae2c35-04ca-5f97-816b-10c376583efe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP18-Pad24)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 24 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 93.18
+                    },
+                    "uuid": "d32186d0-daa2-5eb1-a30c-2d12480e2b9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP19-Pad25)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 25 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 90.64
+                    },
+                    "uuid": "c5175ad9-77a2-5716-a855-a44669986c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP20-Pad26)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 26 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 88.1
+                    },
+                    "uuid": "c7b22a2a-4322-534f-9df7-985f65a700ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP21-Pad27)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 27 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 85.56
+                    },
+                    "uuid": "938f2005-8b39-5aa9-8aff-2b0c3c130ee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 28 [GND]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 83.02
+                    },
+                    "uuid": "0b65e9d3-6de0-52df-bbc8-81998de0eb30"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP22-Pad29)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 29 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 80.48
+                    },
+                    "uuid": "5781eb0e-6903-56f7-aea0-a2a4f65205ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-RUN-Pad30)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 30 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 77.94
+                    },
+                    "uuid": "f3cb932e-dcd3-5bee-a7e6-740dd4ab71d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC0) 与原理图 (/ADC0) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 31 [ADC0]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 75.4
+                    },
+                    "uuid": "f57a6919-dbe8-534e-bb8f-6132814b97a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP27_ADC1-Pad32)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 32 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 72.86
+                    },
+                    "uuid": "ade75bb5-1a15-5d88-a47d-acf5d4ef3cb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 33 [GND]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 70.32
+                    },
+                    "uuid": "e19e3e09-548e-54fa-885f-fcf4e10ff783"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-GP28_ADC2-Pad34)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 34 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 67.78
+                    },
+                    "uuid": "1e36ba96-4b7d-5709-8245-abd7c5245d82"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-ADC_VREF-Pad35)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 35 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 65.24
+                    },
+                    "uuid": "a45899b2-df1c-509b-891e-47d29df13ee3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (PICO_3V3) 与原理图 (/PICO_3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 36 [PICO_3V3]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 62.7
+                    },
+                    "uuid": "bb5025f5-b557-5b2f-9c87-645cf64c0ef6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-3V3_EN-Pad37)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 37 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 60.16
+                    },
+                    "uuid": "4a145856-49e0-5da0-b80b-76b693a9462a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 38 [GND]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 57.62
+                    },
+                    "uuid": "27f63056-1fa2-5996-b9de-2dda060e410f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-VSYS-Pad39)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 39 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 55.08
+                    },
+                    "uuid": "a077374f-d84d-562a-85f0-43c196dc288e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(A90-VBUS-Pad40)) 指定的网络",
+            "items": [
+                {
+                    "description": "A90 的PTH 焊盘 40 [<no net>]",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 52.54
+                    },
+                    "uuid": "54852499-a069-5a96-8a1b-ff58b47cee6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_MID) 与原理图 (/AFE_MID) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C31 的焊盘 1 [AFE_MID]",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 70.13
+                    },
+                    "uuid": "fbb0163e-8c19-5e8c-a8da-be5c9bb42852"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C31 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 68.13
+                    },
+                    "uuid": "2d5a807d-9ff4-5178-b692-2ae91acd63cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_IN) 与原理图 (/AFE_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C32 的焊盘 1 [AFE_IN]",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 75.4
+                    },
+                    "uuid": "37373feb-16b2-54cb-99ef-ccd60293f99f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_AC) 与原理图 (/AFE_AC) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C32 的焊盘 2 [AFE_AC]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 75.4
+                    },
+                    "uuid": "e8a1485e-33ca-5397-a140-76a142f70fb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_GAIN) 与原理图 (/AFE_GAIN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C33 的焊盘 1 [AFE_GAIN]",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 79.9
+                    },
+                    "uuid": "f47a57e2-c98d-5f4c-812b-fba62deba393"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SUM) 与原理图 (/AFE_SUM) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C33 的焊盘 2 [AFE_SUM]",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 79.9
+                    },
+                    "uuid": "be124c30-93be-5a6a-8d38-df3e4f584588"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SK) 与原理图 (/AFE_SK) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C34 的焊盘 1 [AFE_SK]",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 72.13
+                    },
+                    "uuid": "4fd5e167-1ba1-5d33-a295-0efba3ed6c0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_DRV) 与原理图 (/AFE_DRV) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C34 的焊盘 2 [AFE_DRV]",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 74.13
+                    },
+                    "uuid": "ce0a538d-aab4-5f1f-b09b-362d842ca0f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_LP) 与原理图 (/AFE_LP) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C35 的焊盘 1 [AFE_LP]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 70.0
+                    },
+                    "uuid": "844884f6-ecee-5f11-92f0-501bf8c4e4b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C35 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 68.0
+                    },
+                    "uuid": "d2071b97-e227-5e49-9c10-47b759fc5e7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC_IN) 与原理图 (/ADC_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C36 的焊盘 1 [ADC_IN]",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 75.4
+                    },
+                    "uuid": "c00be52d-5f64-5ba5-a244-bb805b1d1610"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C36 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 77.4
+                    },
+                    "uuid": "08259da0-e328-5e77-b2bd-06a245c3703e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C37 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 78.7
+                    },
+                    "uuid": "9233d53b-f0fb-569b-9d50-29615014b959"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C37 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 80.7
+                    },
+                    "uuid": "c81aec78-24a6-51a5-9b6c-0224c10f3df4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C38 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 78.7
+                    },
+                    "uuid": "a8f52914-287b-5840-b661-8c92c1a1ec5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C38 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 80.7
+                    },
+                    "uuid": "cd9ec8e9-96f1-5735-9a6f-8cc650260115"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (SYNC_OUT) 与原理图 (/SYNC_OUT) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J90 的PTH 焊盘 1 [SYNC_OUT]",
+                    "pos": {
+                        "x": 55.08,
+                        "y": 60.16
+                    },
+                    "uuid": "f6ad2757-ab26-5474-9f82-5cc015f19640"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J90 的PTH 焊盘 2 [GND]",
+                    "pos": {
+                        "x": 55.08,
+                        "y": 62.7
+                    },
+                    "uuid": "c38d92a7-798b-5897-a820-246dcc6fe9ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (TX1) 与原理图 (/TX1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J91 的PTH 焊盘 1 [TX1]",
+                    "pos": {
+                        "x": 55.08,
+                        "y": 77.94
+                    },
+                    "uuid": "73d5425e-6a7b-507b-b333-9bcd0f56da7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RX1) 与原理图 (/RX1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J91 的PTH 焊盘 2 [RX1]",
+                    "pos": {
+                        "x": 55.08,
+                        "y": 80.48
+                    },
+                    "uuid": "9a7c83ac-4863-5d2c-a671-9784819b8fdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J91 的PTH 焊盘 3 [GND]",
+                    "pos": {
+                        "x": 55.08,
+                        "y": 83.02
+                    },
+                    "uuid": "dccbd46f-e78b-52ca-8a72-f8a82bc2fad7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_IN) 与原理图 (/AFE_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J92 的PTH 焊盘 1 [AFE_IN]",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 75.4
+                    },
+                    "uuid": "29d54477-b242-5511-a093-15a3a3182fdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J92 的PTH 焊盘 2 [GND]",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 77.94
+                    },
+                    "uuid": "66aef2c4-2572-5020-b467-db719b7bf0ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R31 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 68.13
+                    },
+                    "uuid": "c56500b3-48af-52b1-be4c-7d62103f7060"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_MID) 与原理图 (/AFE_MID) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R31 的焊盘 2 [AFE_MID]",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 70.13
+                    },
+                    "uuid": "f7d12d24-94e0-5c78-9f7d-6f18e160f379"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_MID) 与原理图 (/AFE_MID) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R32 的焊盘 1 [AFE_MID]",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 70.13
+                    },
+                    "uuid": "433ebbff-682a-54d3-8835-08b317f4d1db"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R32 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 68.13
+                    },
+                    "uuid": "9acb6869-d58a-5edd-b65e-829721fd1a7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_AC) 与原理图 (/AFE_AC) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R33 的焊盘 1 [AFE_AC]",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 75.4
+                    },
+                    "uuid": "71f7567c-e0a0-5aec-9a15-25753b22eb7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SUM) 与原理图 (/AFE_SUM) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R33 的焊盘 2 [AFE_SUM]",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 75.4
+                    },
+                    "uuid": "4940ee5c-50d6-51a2-a47c-2cafd3159ebe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_GAIN) 与原理图 (/AFE_GAIN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R34 的焊盘 1 [AFE_GAIN]",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 77.4
+                    },
+                    "uuid": "7dfa627e-0a7e-5977-928d-b7584278e09c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SUM) 与原理图 (/AFE_SUM) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R34 的焊盘 2 [AFE_SUM]",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 77.4
+                    },
+                    "uuid": "5273054f-9c96-5fe6-8198-a782e6a7fb71"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_GAIN) 与原理图 (/AFE_GAIN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R35 的焊盘 1 [AFE_GAIN]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 64.5
+                    },
+                    "uuid": "6c306a42-4787-5b45-9ce6-4865dfa4034d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SK) 与原理图 (/AFE_SK) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R35 的焊盘 2 [AFE_SK]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 66.5
+                    },
+                    "uuid": "4064a26d-20ef-5bd6-aeff-2e36fa0cabd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SK) 与原理图 (/AFE_SK) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R36 的焊盘 1 [AFE_SK]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 70.0
+                    },
+                    "uuid": "959a3d2c-cc19-5151-b9a1-ac618af6324c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_LP) 与原理图 (/AFE_LP) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R36 的焊盘 2 [AFE_LP]",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 70.0
+                    },
+                    "uuid": "75e8eaac-aba3-5c13-82b9-12022221b9ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_DRV) 与原理图 (/AFE_DRV) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R37 的焊盘 1 [AFE_DRV]",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 75.4
+                    },
+                    "uuid": "102a2402-7e97-5808-bc87-09944b38eaa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC_IN) 与原理图 (/ADC_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R37 的焊盘 2 [ADC_IN]",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 75.4
+                    },
+                    "uuid": "bfc0592c-c56a-5ac2-a1c3-15d33c9a1752"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GP2_REF) 与原理图 (/GP2_REF) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R90 的焊盘 1 [GP2_REF]",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 60.16
+                    },
+                    "uuid": "f559a92b-a6c8-5b8d-a72b-90854d96074d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (SYNC_OUT) 与原理图 (/SYNC_OUT) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R90 的焊盘 2 [SYNC_OUT]",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 60.16
+                    },
+                    "uuid": "cf702b6f-6756-554f-9f5c-1c8cc600f327"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (PICO_3V3) 与原理图 (/PICO_3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 1 [PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 65.4
+                    },
+                    "uuid": "c440c7be-e61e-5e11-847a-b72364c2a581"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [+3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC0) 与原理图 (/ADC0) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R92 的焊盘 1 [ADC0]",
+                    "pos": {
+                        "x": 87.4,
+                        "y": 75.4
+                    },
+                    "uuid": "1ff2556a-3701-5ef3-bf67-15b5a0d36b33"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC_IN) 与原理图 (/ADC_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R92 的焊盘 2 [ADC_IN]",
+                    "pos": {
+                        "x": 89.4,
+                        "y": 75.4
+                    },
+                    "uuid": "22cda1f3-aff4-5de0-8b8e-88446f2716a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (PICO_3V3) 与原理图 (/PICO_3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP90 的PTH 焊盘 1 [PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 62.7
+                    },
+                    "uuid": "719c9a23-abfa-585e-8f68-24942b35a0df"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (ADC_IN) 与原理图 (/ADC_IN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP91 的PTH 焊盘 1 [ADC_IN]",
+                    "pos": {
+                        "x": 94.5,
+                        "y": 75.4
+                    },
+                    "uuid": "a8f3d882-38af-5231-aae9-15330345aac1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP92 的PTH 焊盘 1 [GND]",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 70.32
+                    },
+                    "uuid": "831e79bb-e937-5fef-9606-8cf07cfcc737"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_MID) 与原理图 (/AFE_MID) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP93 的PTH 焊盘 1 [AFE_MID]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 70.13
+                    },
+                    "uuid": "575ebcfb-acaf-5c8f-9805-a1b78d3f8850"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_GAIN) 与原理图 (/AFE_GAIN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP94 的PTH 焊盘 1 [AFE_GAIN]",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 64.5
+                    },
+                    "uuid": "21ce2f49-bf2b-5239-aeb1-0c9c6aae8b86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP95 的PTH 焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 60.0
+                    },
+                    "uuid": "f6b561cd-5092-5561-afdd-8ef99dde70cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "TP96 的PTH 焊盘 1 [GND]",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 83.0
+                    },
+                    "uuid": "13312ab8-a3f9-5d02-801b-1917237ae9b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_GAIN) 与原理图 (/AFE_GAIN) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 1 [AFE_GAIN]",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 76.67
+                    },
+                    "uuid": "d13e048e-2d4f-555e-92b1-710a2307cd08"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_SUM) 与原理图 (/AFE_SUM) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 2 [AFE_SUM]",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 75.4
+                    },
+                    "uuid": "8864c922-3444-5772-b4e1-6e826d365896"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_MID) 与原理图 (/AFE_MID) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 3 [AFE_MID]",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 74.13
+                    },
+                    "uuid": "85acd153-7b9f-552d-be61-596e7147281c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (GND) 与原理图 (/GND) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 4 [GND]",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 72.86
+                    },
+                    "uuid": "a55495d3-b384-56e6-a965-1e95c31e0c15"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_LP) 与原理图 (/AFE_LP) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 5 [AFE_LP]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 72.86
+                    },
+                    "uuid": "1ddc1aa3-de59-541f-82c4-69f86a9bd244"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_DRV) 与原理图 (/AFE_DRV) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 6 [AFE_DRV]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 74.13
+                    },
+                    "uuid": "759c6b02-3332-5265-9f87-5c59c550b76f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (AFE_DRV) 与原理图 (/AFE_DRV) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 7 [AFE_DRV]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 75.4
+                    },
+                    "uuid": "5883e86f-22f6-57ae-90e3-1a842fe496c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (+3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U31 的焊盘 8 [+3V3]",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 76.67
+                    },
+                    "uuid": "193ba74f-2856-5bd9-9f17-792d1a73f168"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "carrier.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'U31'",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 79.0
+                    },
+                    "uuid": "70a6fc1c-b444-5f8a-b91e-26ac5591a4ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 '1'",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 77.95
+                    },
+                    "uuid": "a3f8ca62-56af-5b07-8d0f-37ac57a4b2ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'J92  IN'",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 72.75
+                    },
+                    "uuid": "fc282f73-24e8-5b53-99f1-1dbc96257b59"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'G'",
+                    "pos": {
+                        "x": 138.1,
+                        "y": 77.94
+                    },
+                    "uuid": "78d018ce-2f81-5959-8883-6df64921ba09"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'MID'",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 68.15
+                    },
+                    "uuid": "7391e91f-e12f-5f2a-ba3f-c492e7019323"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'GAIN'",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 62.6
+                    },
+                    "uuid": "32468712-fc8a-50b7-9ad6-5b40ed644051"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'VDD'",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 58.05
+                    },
+                    "uuid": "8bdcf3c6-a0bf-5890-bada-78c8da949670"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'GND'",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 85.1
+                    },
+                    "uuid": "145bf664-8d9f-5bf3-b8b4-50393cdc4c2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R31'",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 66.35
+                    },
+                    "uuid": "075e74cf-4fbe-5f55-8f17-456223333f06"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R32'",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 65.0
+                    },
+                    "uuid": "8030a370-1489-5ede-a1c3-3d7c2843b7e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C31'",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 65.0
+                    },
+                    "uuid": "e69b5312-ac7c-5e6d-a49b-95248a313984"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R33'",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 77.5
+                    },
+                    "uuid": "757c1d76-3bcf-5f08-8ba9-4c9949bbac50"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C32'",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 77.5
+                    },
+                    "uuid": "e26cd2fa-1f45-5868-b10c-498f051739ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R34'",
+                    "pos": {
+                        "x": 118.7,
+                        "y": 79.0
+                    },
+                    "uuid": "a9fece56-2249-507d-84f5-ae8fefd2c188"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C33'",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 82.0
+                    },
+                    "uuid": "cb6ab114-ad13-5017-af4d-c34995a7b6c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R35'",
+                    "pos": {
+                        "x": 99.25,
+                        "y": 65.5
+                    },
+                    "uuid": "1a02dbe6-9f64-5733-aab3-6de5539a9424"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R36'",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 71.85
+                    },
+                    "uuid": "c0c4b30c-5f92-57e8-a99b-9f6a6ad86352"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'R37'",
+                    "pos": {
+                        "x": 102.4,
+                        "y": 77.15
+                    },
+                    "uuid": "99746c0e-9bad-55d6-a777-118c0c0edbbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C34'",
+                    "pos": {
+                        "x": 96.4,
+                        "y": 71.0
+                    },
+                    "uuid": "fcb65d3f-7cf2-5299-bcd3-61f32bea1902"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C35'",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 69.5
+                    },
+                    "uuid": "b137bcf0-019e-554b-961b-40a82dac10b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C36'",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 80.4
+                    },
+                    "uuid": "04c9c86b-9fbe-5ca5-9fc1-18f54ce9a427"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C37'",
+                    "pos": {
+                        "x": 106.6,
+                        "y": 83.8
+                    },
+                    "uuid": "ea157db9-7371-5d53-b788-b00b72ed1942"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'C38'",
+                    "pos": {
+                        "x": 103.3,
+                        "y": 83.8
+                    },
+                    "uuid": "b2cb571d-30ee-5f85-82d6-d858b7d9f886"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'J90'",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 64.7
+                    },
+                    "uuid": "87f24751-d49f-5903-9786-2007e8150628"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7800 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'J91'",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 85.5
+                    },
+                    "uuid": "620b3486-03ba-5361-b55b-5acacf8087e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        }
+    ]
+}

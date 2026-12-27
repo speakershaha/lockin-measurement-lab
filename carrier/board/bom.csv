@@ -1,0 +1,33 @@
+ref,value,part_or_constraint,land_pattern,quantity,description
+A90,Pico H,SC0917,PicoH_2x20_socket,1,Pico H on two 20-pin female sockets; USB north
+J90,SYNC OUT,,HDR_1x02,1,2.54mm straight male THT
+R90,100R,,R_0805_W,1,0805 100 ohm 1% series resistor; high-Z receiver only
+J91,UART1,,HDR_1x03,1,2.54mm straight male THT
+TP90,PICO_3V3,,Probe_PTH,0,Bare plated test point
+TP91,ADC_IN,,Probe_PTH,0,Bare plated test point
+TP92,GND,,Probe_PTH,0,Bare plated test point
+R91,0R,,R_0805_S,1,"0805 0 ohm removable link, fitted by default"
+R92,0R,,R_0805_E,1,"0805 0 ohm removable link, fitted by default"
+U31,TLV9062IDR,TLV9062IDR,SOIC8_D0008A_S,1,TI D0008A pin 1 southeast
+R31,10k,,R_0805_S,1,0.1% 25ppm/K
+R32,10k,,R_0805_N,1,0.1% 25ppm/K
+C31,4.7u,,C_0805_N,1,X7R 16V 10%
+R33,3.30k,,R_0805_W,1,0.1% 25ppm/K
+C32,1u,,C_0805_W,1,X7R 25V 10% effective 0.7u min at bias
+R34,33.0k,,R_0805_E,1,0.1% 25ppm/K
+C33,1n,,C_0805_E,1,C0G 25V or higher 2%
+R35,8.20k,,R_0805_S,1,0.1% 25ppm/K
+R36,8.20k,,R_0805_E,1,0.1% 25ppm/K
+R37,100,,R_0805_W,1,1% 100ppm/K
+C34,10n,,C_0805_S,1,C0G 25V or higher 2%
+C35,4.7n,,C_0805_N,1,C0G 25V or higher 2%
+C36,2.2n,,C_0805_S,1,C0G 25V or higher 5%
+C37,100n,,C_0805_S,1,X7R 16V 10%
+C38,1u,,C_0805_S,1,X7R 16V 10%
+J92,SIGNAL IN,,HDR_1x02,1,2.54mm straight male THT
+TP93,AFE_MID,,Probe_PTH,0,Bare plated test point
+TP94,AFE_GAIN,,Probe_PTH,0,Bare plated test point
+TP95,+3V3,,Probe_PTH,0,Bare plated test point
+TP96,GND,,Probe_PTH,0,Bare plated test point
+A90 sockets,20x1 2.54 female,PPPC201LFBN-RC,shared with A90,2,Mount socket strips first
+H1-H4,3.2mm NPTH,not fitted,M3 clearance,0,hardware not specified

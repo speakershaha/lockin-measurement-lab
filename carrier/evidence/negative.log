@@ -1,0 +1,13 @@
+PASS 98 pins; supply/ADC link matrix [(1, 1, True, True), (1, 0, True, False), (0, 1, False, True), (0, 0, False, False)]
+REJECT R91 missing BOM R91 BOM population
+REJECT R91 DNP R91 excluded or DNP
+REJECT assertion detached #FLG01.1 ambiguous or missing label []
+REJECT incorrect flag role symbol cache/library: L1:FLAG_R91 got {'1': ('pwr', 'passive', (Decimal('0'), Decimal('0')))} expected {'1': ('pwr', 'po
+REJECT R91 wrong pin connections vs schematic: R91.2 got GND expected +3V3
+REJECT moved hole, count unchanged PTH position/diameter mismatch [(Decimal('49.111'), Decimal('-50.123'), Decimal('0.400')), (Decimal('93'), Decimal('-77.
+REJECT wrong paste side layer set
+REJECT wrong NPTH tool NPTH position/diameter mismatch [(Decimal('54.0'), Decimal('-104.0'), Decimal('3.000')), (Decimal('54'), Decimal('-104')
+REJECT wrong plating declaration PTH plating mismatch
+REJECT trace widened 10 um F.Cu trace geometry/net mismatch
+REJECT GND contour shifted vertex B.Cu filled contour mismatch
+REJECT unfilled board missing B.Cu fill

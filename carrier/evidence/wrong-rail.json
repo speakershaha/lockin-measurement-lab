@@ -1,0 +1,149 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T11:05:52",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "焊盘网络 (/PICO_3V3) 与原理图 (/+3V3) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "carrier.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                },
+                {
+                    "description": "走线 [/PICO_3V3] (F.Cu), 长度: 2.7000 mm",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 62.7
+                    },
+                    "uuid": "acc522f6-3346-5bdf-9640-d8557298da87"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "走线 [/+3V3] (F.Cu), 长度: 6.6000 mm",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "7715e2ee-a9cd-55c2-a8fe-c72ba5a7b000"
+                },
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "走线 [/+3V3] (F.Cu), 长度: 2.9000 mm",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "789269bd-267e-5bc1-aacf-bdae3ea0a8b2"
+                },
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 /PICO_3V3 和 /+3V3)",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                },
+                {
+                    "description": "走线 [/+3V3] (F.Cu), 长度: 2.9000 mm",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "789269bd-267e-5bc1-aacf-bdae3ea0a8b2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 /PICO_3V3 和 /+3V3)",
+            "items": [
+                {
+                    "description": "F.Cu 上 R91 的焊盘 2 [/PICO_3V3]",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "5f976258-b170-5162-87be-b93f8e847d91"
+                },
+                {
+                    "description": "走线 [/+3V3] (F.Cu), 长度: 6.6000 mm",
+                    "pos": {
+                        "x": 88.4,
+                        "y": 67.4
+                    },
+                    "uuid": "7715e2ee-a9cd-55c2-a8fe-c72ba5a7b000"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}
