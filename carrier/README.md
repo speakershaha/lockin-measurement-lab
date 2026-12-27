@@ -46,4 +46,8 @@ The native test checks return codes and JSON, then compares exported data with t
 
 ## Reference basis · 依据
 
-Pin and package references are the [Pico datasheet RP-008307-DS-3](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf), Fig. 2 and §2.1, and [TI SBOS839N](https://www.ti.com/lit/ds/symlink/tlv9062.pdf), Fig. 5-6. See also the [KiCad 10 CLI manual](https://docs.kicad.org/10.0/en/cli/cli.html). The local symbols and footprints are project drawings. External manuals, vendor libraries and tools are excluded. AI assisted design, checks and documentation. Independent human verification is pending. No license is granted here.
+Pin and package references are the [Pico datasheet RP-008307-DS-3](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf), Fig. 2 and §2.1, and [TI SBOS839N](https://www.ti.com/lit/ds/symlink/tlv9062.pdf), Fig. 5-6. See also the [KiCad 10 CLI manual](https://docs.kicad.org/10.0/en/cli/cli.html). The local symbols and footprints are project drawings. External manuals, vendor libraries and tools are excluded. No license is granted here.
+
+AI assisted with carrier design, testing and documentation. Independently reviewed and verified by the project author. This statement does not imply hardware validation or third-party review.
+
+AI 辅助载板设计、测试与文档编写。项目作者已独立复检。此声明不代表实物验证或第三方审查。

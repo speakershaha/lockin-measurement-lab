@@ -105,7 +105,9 @@ The [carrier checks](carrier/README.md) cover fill, reopening, netlists, holes a
 
 ## Authorship and use
 
-AI assisted with the RTL, software, synthetic fixtures, test design, execution, review and documentation. The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted. AI also contributed to the extensions and their execution. Independent verification by the author is pending.
+The repository includes project-generated material only. External tools are separate. No open-source license has been selected or granted.
+
+AI assisted with writing the RTL and software, generating synthetic fixtures, designing and running tests, implementing and rerunning the extensions, reviewing the work and preparing documentation. Independently reviewed and verified by the project author. This statement does not imply third-party review.
 
 ## Related projects
 
